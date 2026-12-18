@@ -13,14 +13,24 @@ if [ "$COUNT" -ne "$TOTAL" ]; then
   exit 1
 fi
 
+# Audio may ship as base64 text (connector pushes are UTF-8 only).
+AUDIO=""
+for ext in wav mp3; do
+  if [ ! -f "projects/$PROJECT/audio.$ext" ] && [ -f "projects/$PROJECT/audio.$ext.b64" ]; then
+    base64 -d "projects/$PROJECT/audio.$ext.b64" > "projects/$PROJECT/audio.$ext"
+    echo "decoded audio.$ext from base64"
+  fi
+  if [ -f "projects/$PROJECT/audio.$ext" ]; then AUDIO="projects/$PROJECT/audio.$ext"; break; fi
+done
+
 VF="null"
 if [ -f "projects/$PROJECT/captions.ass" ]; then
   VF="ass=projects/$PROJECT/captions.ass"
 fi
 
-if [ -f "projects/$PROJECT/audio.wav" ]; then
+if [ -n "$AUDIO" ]; then
   ffmpeg -y -framerate "$FPS" -start_number 0 -i frames/f%04d.jpg \
-    -i "projects/$PROJECT/audio.wav" -vf "$VF" -shortest \
+    -i "$AUDIO" -vf "$VF" -shortest \
     -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
     -c:a aac -b:a 160k -movflags +faststart bosbulat.mp4
 else

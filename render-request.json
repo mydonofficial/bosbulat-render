@@ -1,7 +1,7 @@
 {
-  "project": "test-scene",
-  "total_frames": 90,
-  "chunks": 3,
+  "project": "gaji-naik",
+  "total_frames": 1992,
+  "chunks": 15,
   "fps": 30,
-  "request_id": "smoke-auto-2"
+  "request_id": "gaji-naik-1"
 }
