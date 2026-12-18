@@ -1,12 +1,15 @@
-# BosBulat final render on GitHub Actions (matrix frame chunks + FFmpeg merge).
-# Put this file at .github/workflows/render-bosbulat.yml in the render repo.
-# Repo layout expected: projects/<slug>/web/, tools/render.mjs, tools/package.json
-# Optional per project: projects/<slug>/audio.wav (voice+music mix),
-#                       projects/<slug>/captions.ass (burned in if present)
-# Status: prepared 2026-12-18, not yet run on GitHub (needs yarman's repo).
+# BosBulat/BosStick final render on GitHub Actions (matrix frame chunks + FFmpeg merge).
+# Auto-trigger: pushing render-request.json starts a render with its settings:
+#   {"project": "<slug>", "total_frames": 1830, "chunks": 15, "fps": 30, "request_id": "<unique>"}
+# Manual runs from the Actions tab still work and override the file.
+# Repo layout: projects/<slug>/web/, tools/render.mjs, tools/merge.sh
+# Optional per project: projects/<slug>/audio.wav, projects/<slug>/captions.ass
 name: Render BosBulat
 
 on:
+  push:
+    paths:
+      - "render-request.json"
   workflow_dispatch:
     inputs:
       project:
@@ -30,7 +33,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: render-bosbulat-${{ inputs.project }}
+  group: render-bosbulat
   cancel-in-progress: false
 
 jobs:
@@ -38,25 +41,49 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
+      project: ${{ steps.plan.outputs.project }}
+      total_frames: ${{ steps.plan.outputs.total_frames }}
+      chunks: ${{ steps.plan.outputs.chunks }}
+      fps: ${{ steps.plan.outputs.fps }}
     steps:
+      - uses: actions/checkout@v4
       - id: plan
         env:
-          TOTAL: ${{ inputs.total_frames }}
-          CHUNKS: ${{ inputs.chunks }}
+          EVENT: ${{ github.event_name }}
+          IN_PROJECT: ${{ inputs.project }}
+          IN_TOTAL: ${{ inputs.total_frames }}
+          IN_CHUNKS: ${{ inputs.chunks }}
+          IN_FPS: ${{ inputs.fps }}
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, os
-          total, chunks = int(os.environ["TOTAL"]), int(os.environ["CHUNKS"])
+          import json, os, re
+          if os.environ["EVENT"] == "workflow_dispatch":
+              cfg = {"project": os.environ["IN_PROJECT"],
+                     "total_frames": os.environ["IN_TOTAL"],
+                     "chunks": os.environ["IN_CHUNKS"],
+                     "fps": os.environ["IN_FPS"]}
+          else:
+              cfg = json.load(open("render-request.json"))
+          project = str(cfg["project"])
+          if not re.fullmatch(r"[A-Za-z0-9._-]+", project):
+              raise SystemExit(f"bad project slug: {project!r}")
+          total, chunks, fps = int(cfg["total_frames"]), int(cfg["chunks"]), int(cfg["fps"])
           if total < 1:
               raise SystemExit("total_frames must be at least 1")
           if not 1 <= chunks <= 20:
               raise SystemExit("chunks must be between 1 and 20")
+          if not 1 <= fps <= 60:
+              raise SystemExit("fps must be between 1 and 60")
           per = -(-total // chunks)
           include = [
               {"chunk": i, "start": i * per, "end": min(total, (i + 1) * per) - 1}
               for i in range(chunks) if i * per < total
           ]
           print("matrix=" + json.dumps({"include": include}))
+          print(f"project={project}")
+          print(f"total_frames={total}")
+          print(f"chunks={chunks}")
+          print(f"fps={fps}")
           PY
 
   render:
@@ -83,7 +110,7 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Render frames ${{ matrix.start }}-${{ matrix.end }}
         env:
-          WEB: ${{ github.workspace }}/projects/${{ inputs.project }}/web
+          WEB: ${{ github.workspace }}/projects/${{ needs.plan.outputs.project }}/web
         run: |
           node tools/render.mjs "$GITHUB_WORKSPACE/frames" "${{ matrix.start }}-${{ matrix.end }}"
           ls frames | wc -l
@@ -95,7 +122,7 @@ jobs:
           retention-days: 3
 
   merge:
-    needs: render
+    needs: [plan, render]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -112,9 +139,9 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-core
       - name: Encode final video
         env:
-          PROJECT: ${{ inputs.project }}
-          FPS: ${{ inputs.fps }}
-          TOTAL: ${{ inputs.total_frames }}
+          PROJECT: ${{ needs.plan.outputs.project }}
+          FPS: ${{ needs.plan.outputs.fps }}
+          TOTAL: ${{ needs.plan.outputs.total_frames }}
         run: bash tools/merge.sh
       - uses: actions/upload-artifact@v4
         with:
@@ -124,9 +151,9 @@ jobs:
       - name: Publish video as release asset
         env:
           GH_TOKEN: ${{ github.token }}
-          PROJECT: ${{ inputs.project }}
+          PROJECT: ${{ needs.plan.outputs.project }}
         run: |
           TAG="render-${PROJECT}-${{ github.run_id }}"
           gh release create "$TAG" bosbulat.mp4 \
             --title "BosBulat render: $PROJECT (run ${{ github.run_id }})" \
-            --notes "Frames: ${{ inputs.total_frames }} at ${{ inputs.fps }} fps, ${{ inputs.chunks }} chunks."
+            --notes "Frames: ${{ needs.plan.outputs.total_frames }} at ${{ needs.plan.outputs.fps }} fps, ${{ needs.plan.outputs.chunks }} chunks."
