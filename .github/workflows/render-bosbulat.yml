@@ -106,42 +106,16 @@ jobs:
           pattern: frames-chunk-*
           path: frames
           merge-multiple: true
-      - name: Install caption fonts
-        if: hashFiles(format('projects/{0}/captions.ass', inputs.project)) != ''
+      - name: Install FFmpeg and caption fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-core
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core
       - name: Encode final video
         env:
           PROJECT: ${{ inputs.project }}
           FPS: ${{ inputs.fps }}
           TOTAL: ${{ inputs.total_frames }}
-        run: |
-          COUNT=$(find frames -name 'f*.jpg' | wc -l)
-          echo "frames: $COUNT / $TOTAL"
-          if [ "$COUNT" -ne "$TOTAL" ]; then
-            echo "::error::Expected $TOTAL frames, got $COUNT"
-            exit 1
-          fi
-          VF="null"
-          if [ -f "projects/$PROJECT/captions.ass" ]; then
-            VF="ass=projects/$PROJECT/captions.ass"
-          fi
-          if [ -f "projects/$PROJECT/audio.wav" ]; then
-            ffmpeg -y -framerate "$FPS" -start_number 0 -i frames/f%04d.jpg \
-              -i "projects/$PROJECT/audio.wav" -vf "$VF" -shortest \
-              -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
-              -c:a aac -b:a 160k -movflags +faststart bosbulat.mp4
-          else
-            ffmpeg -y -framerate "$FPS" -start_number 0 -i frames/f%04d.jpg \
-              -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=44100 \
-              -vf "$VF" -shortest \
-              -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
-              -c:a aac -movflags +faststart bosbulat.mp4
-          fi
-          ffprobe -v error -show_entries format=duration,size \
-            -show_entries stream=width,height,r_frame_rate,codec_name \
-            -of default=noprint_wrappers=1 bosbulat.mp4
+        run: bash tools/merge.sh
       - uses: actions/upload-artifact@v4
         with:
           name: bosbulat-video
