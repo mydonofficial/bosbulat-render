@@ -99,7 +99,7 @@ const signTex = (lines, bg, fg, pw = 2, ph = 1) => {
   g.fillStyle = bg; g.fillRect(0, 0, w, h); g.strokeStyle = fg; g.lineWidth = 14; g.strokeRect(10, 10, w - 20, h - 20);
   g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle';
   const n = lines.length;
-  lines.forEach((t, i) => { let fs = h / (n + 0.55); g.font = `900 ${fs}px Arial, sans-serif`; while (g.measureText(t).width > w * 0.88 && fs > 20) { fs *= 0.94; g.font = `900 ${fs}px Arial, sans-serif`; } g.fillText(t, w / 2, h * (i + 0.5) / n); });
+  lines.forEach((t, i) => { let fs = h / (n + 0.95); g.font = `900 ${fs}px Arial, sans-serif`; while (g.measureText(t).width > w * 0.88 && fs > 20) { fs *= 0.94; g.font = `900 ${fs}px Arial, sans-serif`; } g.fillText(t, w / 2, h * (i + 0.5) / n); });
   const t = P.tex(c); t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return t;
 };
 const sign = (lines, bg, fg, w, h, x, y, z, parent = world, framePad = 0.18) => {
@@ -178,8 +178,8 @@ add(box(8.2, 0.05, 3.6), toon({ color: '#3e6a7a' }), 4.1, 0.028, -1.2, world, { 
 windowAt(-4.4, 3.6, 2.4, 2.8, '#ffe0ae'); windowAt(4.6, 3.6, 2.4, 2.8, '#bfe0f2');
 deskAt(-4.6, -3.1, '#5a3a24', 2.6); deskAt(4.4, -3.1, '#6a7a86', 2.6);
 chairAt(-4.6, -3.95, '#7c2630'); chairAt(4.4, -3.95, '#3a4a5a');
-const yearsSign = sign(['10 YEARS'], '#2b2f3d', '#ffe9a8', 2.7, 0.95, 0, 3.55, -4.12);
-const hookBanner = sign(['REJECTED. THEN BEGGED FOR HELP.'], '#b8282b', '#ffffff', 7.6, 0.78, 0, 4.5, -4.12); // in front of divider front face (-4.3) // top banner: feet/subtitle zone stay clear
+const yearsSign = sign(['10 YEARS'], '#2b2f3d', '#ffe9a8', 2.7, 0.95, 0, 3.32, -4.12);
+const hookBanner = sign(['REJECTED. THEN BEGGED FOR HELP.'], '#b8282b', '#ffffff', 7.6, 0.92, 0, 4.32, -4.12); // in front of divider front face (-4.3) // top banner: feet/subtitle zone stay clear
 
 // ===== MANSION office (24, warm) =====
 room(24, '#ecd9b8', '#8a6a4c', '#8e2f35');
@@ -263,7 +263,7 @@ add(box(3.4, 0.14, 0.14), whiteM, 100.9, 0.82, -1.9, world, { cast: false });
 // ===== MICHAEL office (120, cool daylight) + hinged door =====
 room(120, '#dce8f0', '#9ab0bc', '#3e6a7a');
 windowAt(115.6, 3.6, 2.5, 2.9, '#cfeaf7'); windowAt(118.6, 3.6, 2.5, 2.9, '#cfeaf7');
-stationSigns.push(sign(['HARBORLINE MANAGEMENT'], '#1f3355', '#ffffff', 4.6, 0.78, 117.8, 4.58, -4.52));
+stationSigns.push(sign(['HARBORLINE MANAGEMENT'], '#1f3355', '#ffffff', 4.6, 0.78, 117.8, 4.42, -4.3));
 deskAt(120, -3.1, '#6a7a86', 3.8); chairAt(120, -4.0, '#3a4a5a');
 plantAt(114.9, -3.5, 1.05); lampAt(125.6, -3.5);
 dataBoard('units', ['40 UNITS', 'MANAGED'], '#ffffff', '#0e7c86', 121.6, 3.4, 3.2, 1.9);
@@ -394,7 +394,7 @@ function worldState(S, f) {
     if (boards[k].visible) { const s = 0.86 + 0.14 * Math.min(1, Math.max(0, S.boardPop)); boards[k].scale.setScalar(s); }
   }
   hookBanner.visible = S.set === 'hook' && !!S.board;
-  if (hookBanner.visible) hookBanner.material.map = boardTex(S.board, '#b8282b', '#ffffff', 7.6, 0.78);
+  if (hookBanner.visible) hookBanner.material.map = boardTex(S.board, '#b8282b', '#ffffff', 7.6, 0.92);
   yearsSign.visible = S.set === 'hook';
   dynBoard.visible = !!S.board && S.set !== 'hook';
   for (const sg of stationSigns) if (sg.userData.setKey === S.set) sg.visible = !S.board;

@@ -141,7 +141,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -1.9,
+    -0.95,
     "neutral",
     "clasp",
     "clasp",
@@ -153,7 +153,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carterOld",
-    1.9,
+    0.95,
     "neutral",
     "hang",
     "hang",
@@ -179,7 +179,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    -2.6,
+    -0.2,
     "neutral",
     "clasp",
     "clasp",
@@ -187,7 +187,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carter",
-    0,
+    3.2,
     "neutral",
     "hang",
     "hang",
@@ -220,7 +220,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    0,
+    3.4,
     "neutral",
     "hold",
     "holdUp",
@@ -234,7 +234,7 @@ export const SHOTS_DATA = [
   "board": "SAVED FOR 8 MONTHS",
   "ring": 1,
   "ringClose": 0,
-  "ringX": 48.68,
+  "ringX": 52.08,
   "ringY": 1.38
  },
  {
@@ -265,7 +265,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carter",
-    2.6,
+    3.2,
     "neutral",
     "cross",
     "cross",
@@ -294,7 +294,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carter",
-    -2.6,
+    3.2,
     "neutral",
     "hang",
     "point",
@@ -306,7 +306,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michael",
-    0,
+    -1.4,
     "neutral",
     "hold",
     "holdUp",
@@ -314,7 +314,7 @@ export const SHOTS_DATA = [
    ],
    [
     "emma",
-    2.6,
+    -3.8,
     "neutral",
     "hang",
     "hang",
@@ -324,7 +324,7 @@ export const SHOTS_DATA = [
   "board": "",
   "ring": 1,
   "ringClose": 0,
-  "ringX": 24.68,
+  "ringX": 23.28,
   "ringY": 1.38
  },
  {
@@ -339,7 +339,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carter",
-    -2.6,
+    3.2,
     "neutral",
     "cross",
     "cross",
@@ -351,7 +351,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michael",
-    0,
+    -1.4,
     "neutral",
     "clasp",
     "clasp",
@@ -359,7 +359,7 @@ export const SHOTS_DATA = [
    ],
    [
     "emma",
-    2.6,
+    -3.8,
     "think",
     "hang",
     "hang",
@@ -396,7 +396,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carter",
-    2.6,
+    3.2,
     "neutral",
     "chin",
     "cross",
@@ -437,7 +437,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carter",
-    2.6,
+    3.2,
     "neutral",
     "cross",
     "cross",
@@ -532,7 +532,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    0,
+    3.4,
     "neutral",
     "hold",
     "holdUp",
@@ -547,7 +547,7 @@ export const SHOTS_DATA = [
   "board": "NEVER AGAIN",
   "ring": 1,
   "ringClose": 0,
-  "ringX": 48.68,
+  "ringX": 52.08,
   "ringY": 1.38
  },
  {
@@ -562,7 +562,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    0,
+    3.4,
     "neutral",
     "hold",
     "hold",
@@ -651,7 +651,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carter",
-    -2.6,
+    3.8,
     "neutral",
     "hang",
     "holdUp",
@@ -659,7 +659,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board1",
-    0,
+    -1.6,
     "neutral",
     "hang",
     "hang",
@@ -671,7 +671,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board2",
-    2.6,
+    1.6,
     "neutral",
     "hang",
     "hang",
@@ -751,7 +751,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    0,
+    3.4,
     "neutral",
     "hold",
     "hold",
@@ -831,7 +831,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    0,
+    3.4,
     "neutral",
     "hang",
     "hold",
@@ -857,7 +857,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carter",
-    -1.9,
+    -3.8,
     "neutral",
     "hang",
     "point",
@@ -865,7 +865,7 @@ export const SHOTS_DATA = [
    ],
    [
     "john",
-    1.9,
+    0,
     "nervous",
     "clasp",
     "clasp",
@@ -978,7 +978,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michael",
-    0,
+    3.4,
     "neutral",
     "hold",
     "hold",
@@ -1096,7 +1096,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "anne",
-    -1.9,
+    -3.8,
     "neutral",
     "hold",
     "hold",
@@ -1106,7 +1106,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michael",
-    1.9,
+    0,
     "neutral",
     "hang",
     "hang",
@@ -1132,7 +1132,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "anne",
-    -1.9,
+    -3.8,
     "neutral",
     "hang",
     "point",
@@ -1140,7 +1140,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michael",
-    1.9,
+    0,
     "neutral",
     "hold",
     "hold",
@@ -1166,7 +1166,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "anne",
-    -1.9,
+    -3.8,
     "neutral",
     "hold",
     "hold",
@@ -1176,7 +1176,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michaelOld",
-    1.9,
+    0,
     "neutral",
     "hang",
     "hang",
@@ -1311,7 +1311,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carter",
-    -1.9,
+    0,
     "neutral",
     "cross",
     "cross",
@@ -1323,7 +1323,7 @@ export const SHOTS_DATA = [
    ],
    [
     "john",
-    1.9,
+    3.8,
     "smile",
     "hold",
     "hold",
@@ -1346,7 +1346,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -1.9,
+    -0.95,
     "neutral",
     "hang",
     "hang",
@@ -1358,7 +1358,7 @@ export const SHOTS_DATA = [
    ],
    [
     "anne",
-    1.9,
+    0.95,
     "neutral",
     "hang",
     "hang",
@@ -1412,7 +1412,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    0,
+    3.4,
     "neutral",
     "hang",
     "hang",
@@ -1556,7 +1556,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "john",
-    -1.9,
+    0,
     "neutral",
     "cross",
     "cross",
@@ -1568,7 +1568,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carterOld",
-    1.9,
+    3.8,
     "neutral",
     "clasp",
     "clasp",
@@ -1589,7 +1589,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "board1",
-    -2.6,
+    -1.6,
     "neutral",
     "hang",
     "hang",
@@ -1601,7 +1601,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board2",
-    0,
+    1.6,
     "neutral",
     "hang",
     "hang",
@@ -1613,7 +1613,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carterOld",
-    2.6,
+    -3.8,
     "neutral",
     "hang",
     "hang",
@@ -1663,7 +1663,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "emmaOld",
-    -1.9,
+    3.2,
     "neutral",
     "hold",
     "hold",
@@ -1676,7 +1676,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carterOld",
-    1.9,
+    -0.2,
     "neutral",
     "hang",
     "hang",
@@ -1730,7 +1730,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -1.9,
+    -0.95,
     "neutral",
     "hang",
     "hang",
@@ -1742,7 +1742,7 @@ export const SHOTS_DATA = [
    ],
    [
     "anne",
-    1.9,
+    0.95,
     "neutral",
     "hang",
     "hang",
@@ -1767,7 +1767,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "anne",
-    -1.9,
+    -3.8,
     "neutral",
     "hang",
     "point",
@@ -1775,7 +1775,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board2",
-    1.9,
+    0,
     "neutral",
     "hold",
     "hold",
@@ -1801,7 +1801,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "board1",
-    -1.9,
+    -1.6,
     "neutral",
     "hang",
     "hang",
@@ -1813,7 +1813,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board2",
-    1.9,
+    1.6,
     "neutral",
     "hang",
     "hang",
@@ -1838,7 +1838,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "board1",
-    -2.6,
+    -1.6,
     "neutral",
     "hang",
     "hang",
@@ -1850,7 +1850,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board2",
-    0,
+    1.6,
     "neutral",
     "hang",
     "hang",
@@ -1862,7 +1862,7 @@ export const SHOTS_DATA = [
    ],
    [
     "emmaOld",
-    2.6,
+    -3.8,
     "neutral",
     "hang",
     "hang",
@@ -1883,7 +1883,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carterOld",
-    0,
+    3.2,
     "think",
     "hang",
     "hold",
@@ -1963,11 +1963,7 @@ export const SHOTS_DATA = [
     "neutral",
     "hang",
     "hang",
-    {
-     "pose": "sit",
-     "y": 1.04,
-     "z": -2.8
-    }
+    {}
    ]
   ],
   "board": "",
@@ -1985,20 +1981,17 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -2.6,
+    2.8,
     "neutral",
     "hold",
     "hold",
     {
-     "pose": "sit",
-     "y": 1.04,
-     "z": -2.8,
      "propR": "folder"
     }
    ],
    [
     "carterOld",
-    0,
+    -0.95,
     "neutral",
     "hold",
     "hold",
@@ -2011,7 +2004,7 @@ export const SHOTS_DATA = [
    ],
    [
     "anne",
-    2.6,
+    0.95,
     "neutral",
     "hold",
     "hold",
@@ -2037,7 +2030,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carterOld",
-    -1.9,
+    -0.95,
     "think",
     "hang",
     "hang",
@@ -2049,7 +2042,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michaelOld",
-    1.9,
+    0.95,
     "neutral",
     "clasp",
     "clasp",
@@ -2074,7 +2067,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -2.6,
+    -0.95,
     "neutral",
     "chin",
     "cross",
@@ -2086,19 +2079,15 @@ export const SHOTS_DATA = [
    ],
    [
     "carterOld",
-    0,
+    -2.8,
     "neutral",
     "chin",
     "cross",
-    {
-     "pose": "sit",
-     "y": 1.04,
-     "z": -2.8
-    }
+    {}
    ],
    [
     "anne",
-    2.6,
+    0.95,
     "neutral",
     "hang",
     "hang",
@@ -2156,7 +2145,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -2.6,
+    2.8,
     "neutral",
     "hang",
     "point",
@@ -2164,7 +2153,7 @@ export const SHOTS_DATA = [
    ],
    [
     "carterOld",
-    0,
+    -0.95,
     "neutral",
     "chin",
     "cross",
@@ -2176,7 +2165,7 @@ export const SHOTS_DATA = [
    ],
    [
     "anne",
-    2.6,
+    0.95,
     "neutral",
     "chin",
     "cross",
@@ -2276,7 +2265,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carterOld",
-    -1.9,
+    -0.95,
     "neutral",
     "hang",
     "hang",
@@ -2288,7 +2277,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michaelOld",
-    1.9,
+    0.95,
     "neutral",
     "hang",
     "hang",
@@ -2325,11 +2314,7 @@ export const SHOTS_DATA = [
     "neutral",
     "hang",
     "hang",
-    {
-     "pose": "sit",
-     "y": 1.04,
-     "z": -2.8
-    }
+    {}
    ]
   ],
   "board": "",
@@ -2389,7 +2374,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -2.6,
+    3.8,
     "neutral",
     "hang",
     "point",
@@ -2397,7 +2382,7 @@ export const SHOTS_DATA = [
    ],
    [
     "board2",
-    0,
+    -1.6,
     "neutral",
     "hang",
     "hang",
@@ -2409,7 +2394,7 @@ export const SHOTS_DATA = [
    ],
    [
     "emmaOld",
-    2.6,
+    1.6,
     "neutral",
     "hang",
     "hang",
@@ -2544,7 +2529,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "carterOld",
-    -1.9,
+    -0.95,
     "neutral",
     "hang",
     "hang",
@@ -2556,7 +2541,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michaelOld",
-    1.9,
+    0.95,
     "neutral",
     "hang",
     "hang",
@@ -2581,7 +2566,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "emmaOld",
-    -1.9,
+    -3.8,
     "neutral",
     "clasp",
     "clasp",
@@ -2589,7 +2574,7 @@ export const SHOTS_DATA = [
    ],
    [
     "michaelOld",
-    1.9,
+    0,
     "neutral",
     "hang",
     "hang",
@@ -2615,7 +2600,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    -1.9,
+    0,
     "neutral",
     "hang",
     "hang",
@@ -2627,15 +2612,11 @@ export const SHOTS_DATA = [
    ],
    [
     "emmaOld",
-    1.9,
+    3.8,
     "neutral",
     "hang",
     "hang",
-    {
-     "pose": "sit",
-     "y": 1.04,
-     "z": -2.8
-    }
+    {}
    ]
   ],
   "board": "\"WE WERE TOO BLIND\""
@@ -2738,7 +2719,7 @@ export const SHOTS_DATA = [
   "cast": [
    [
     "michaelOld",
-    0,
+    3.4,
     "neutral",
     "hold",
     "holdUp",
@@ -2753,7 +2734,7 @@ export const SHOTS_DATA = [
   "board": "",
   "ring": 1,
   "ringClose": 0,
-  "ringX": 48.68,
+  "ringX": 52.08,
   "ringY": 1.38
  },
  {
