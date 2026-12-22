@@ -1,0 +1,299 @@
+[Script Info]
+Title: BosKartun Michael
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,40,&H00FFFFFF,&H00FFFFFF,&H00141414,&H64000000,-1,0,0,0,100,100,0,0,1,3,2,2,150,150,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:01.67,Default,,0,0,0,,Ten years ago,
+Dialogue: 0,0:00:01.67,0:00:03.80,Default,,0,0,0,,this millionaire rejected Michael for
+Dialogue: 0,0:00:03.80,0:00:06.77,Default,,0,0,0,,being too poor to marry his daughter.
+Dialogue: 0,0:00:06.95,0:00:07.39,Default,,0,0,0,,Today,
+Dialogue: 0,0:00:07.39,0:00:10.92,Default,,0,0,0,,he is begging Michael to save his company,
+Dialogue: 0,0:00:10.92,0:00:11.80,Default,,0,0,0,,his employees,
+Dialogue: 0,0:00:11.80,0:00:13.57,Default,,0,0,0,,and everything he built.
+Dialogue: 0,0:00:13.75,0:00:16.88,Default,,0,0,0,,Michael earned $3,600 a month.
+Dialogue: 0,0:00:16.88,0:00:20.64,Default,,0,0,0,,Carter's empire was worth $80 million.
+Dialogue: 0,0:00:20.64,0:00:23.76,Default,,0,0,0,,Only one survived the storm.
+Dialogue: 0,0:00:23.94,0:00:26.88,Default,,0,0,0,,This is the night the tables turned,
+Dialogue: 0,0:00:26.88,0:00:28.98,Default,,0,0,0,,and the boring money won.
+Dialogue: 0,0:00:29.46,0:00:30.93,Default,,0,0,0,,Ten years earlier,
+Dialogue: 0,0:00:30.93,0:00:32.41,Default,,0,0,0,,Michael was twenty-seven,
+Dialogue: 0,0:00:32.41,0:00:35.86,Default,,0,0,0,,a junior staffer in Carter's finance department.
+Dialogue: 0,0:00:36.04,0:00:40.09,Default,,0,0,0,,For eight months he had saved for a simple
+Dialogue: 0,0:00:40.09,0:00:40.55,Default,,0,0,0,,ring,
+Dialogue: 0,0:00:40.55,0:00:43.25,Default,,0,0,0,,skipping lunches out and weekend trips.
+Dialogue: 0,0:00:43.43,0:00:44.39,Default,,0,0,0,,That evening,
+Dialogue: 0,0:00:44.39,0:00:46.30,Default,,0,0,0,,in Carter's mansion office,
+Dialogue: 0,0:00:46.30,0:00:49.18,Default,,0,0,0,,he asked Emma to marry him.
+Dialogue: 0,0:00:49.36,0:00:51.85,Default,,0,0,0,,Carter did not even stand up.
+Dialogue: 0,0:00:51.85,0:00:53.93,Default,,0,0,0,,He looked at Michael's shoes,
+Dialogue: 0,0:00:53.93,0:00:55.59,Default,,0,0,0,,then at the ring.
+Dialogue: 0,0:00:55.77,0:00:58.92,Default,,0,0,0,,My daughter will not marry a man who
+Dialogue: 0,0:00:58.92,0:01:00.89,Default,,0,0,0,,rents his apartment, Carter said.
+Dialogue: 0,0:01:01.07,0:01:02.32,Default,,0,0,0,,Emma loved Michael.
+Dialogue: 0,0:01:02.32,0:01:05.24,Default,,0,0,0,,But she had never once disobeyed her
+Dialogue: 0,0:01:05.24,0:01:05.66,Default,,0,0,0,,father,
+Dialogue: 0,0:01:05.66,0:01:07.74,Default,,0,0,0,,or paid her own rent.
+Dialogue: 0,0:01:07.92,0:01:09.17,Default,,0,0,0,,For one second,
+Dialogue: 0,0:01:09.17,0:01:11.66,Default,,0,0,0,,Michael believed she would choose him.
+Dialogue: 0,0:01:11.66,0:01:13.31,Default,,0,0,0,,Carter tapped the desk,
+Dialogue: 0,0:01:13.31,0:01:14.97,Default,,0,0,0,,and the second died.
+Dialogue: 0,0:01:15.16,0:01:16.64,Default,,0,0,0,,She said nothing.
+Dialogue: 0,0:01:16.64,0:01:18.62,Default,,0,0,0,,And in that silence,
+Dialogue: 0,0:01:18.62,0:01:20.60,Default,,0,0,0,,Michael heard his answer.
+Dialogue: 0,0:01:20.78,0:01:22.96,Default,,0,0,0,,He thanked Carter for his time,
+Dialogue: 0,0:01:22.96,0:01:24.42,Default,,0,0,0,,walked past the fountain,
+Dialogue: 0,0:01:24.42,0:01:26.97,Default,,0,0,0,,and drove home in his old car.
+Dialogue: 0,0:01:27.15,0:01:30.36,Default,,0,0,0,,That night he wrote one sentence in a
+Dialogue: 0,0:01:30.36,0:01:30.76,Default,,0,0,0,,notebook:
+Dialogue: 0,0:01:30.76,0:01:33.56,Default,,0,0,0,,never again be judged by a salary.
+Dialogue: 0,0:01:33.74,0:01:36.47,Default,,0,0,0,,Then he did something Carter never
+Dialogue: 0,0:01:36.47,0:01:36.92,Default,,0,0,0,,expected.
+Dialogue: 0,0:01:36.92,0:01:41.00,Default,,0,0,0,,He opened his bank statement and made a plan.
+Dialogue: 0,0:01:41.18,0:01:42.61,Default,,0,0,0,,Because that night,
+Dialogue: 0,0:01:42.61,0:01:45.45,Default,,0,0,0,,two balance sheets began moving in
+Dialogue: 0,0:01:45.45,0:01:46.40,Default,,0,0,0,,opposite directions.
+Dialogue: 0,0:01:46.88,0:01:49.08,Default,,0,0,0,,Carter's empire looked magnificent:
+Dialogue: 0,0:01:49.08,0:01:50.18,Default,,0,0,0,,office towers,
+Dialogue: 0,0:01:50.18,0:01:51.28,Default,,0,0,0,,shopping plazas,
+Dialogue: 0,0:01:51.28,0:01:54.57,Default,,0,0,0,,and a name in gold letters.
+Dialogue: 0,0:01:54.75,0:01:56.90,Default,,0,0,0,,Every year he borrowed more,
+Dialogue: 0,0:01:56.90,0:01:57.76,Default,,0,0,0,,bought bigger,
+Dialogue: 0,0:01:57.76,0:02:01.63,Default,,0,0,0,,and told the board growth was the only safety.
+Dialogue: 0,0:02:01.81,0:02:05.09,Default,,0,0,0,,But behind the gold letters sat $96
+Dialogue: 0,0:02:05.09,0:02:06.50,Default,,0,0,0,,million of debt,
+Dialogue: 0,0:02:06.50,0:02:09.31,Default,,0,0,0,,more than the empire was worth.
+Dialogue: 0,0:02:09.49,0:02:11.15,Default,,0,0,0,,His proudest project,
+Dialogue: 0,0:02:11.15,0:02:13.35,Default,,0,0,0,,a prestige tower downtown,
+Dialogue: 0,0:02:13.35,0:02:17.21,Default,,0,0,0,,was financed almost entirely with borrowed money.
+Dialogue: 0,0:02:17.39,0:02:21.07,Default,,0,0,0,,Michael's numbers were smaller and far
+Dialogue: 0,0:02:21.07,0:02:22.29,Default,,0,0,0,,less glamorous.
+Dialogue: 0,0:02:22.29,0:02:22.91,Default,,0,0,0,,Salary:
+Dialogue: 0,0:02:22.91,0:02:24.75,Default,,0,0,0,,$3,600 a month.
+Dialogue: 0,0:02:24.93,0:02:27.96,Default,,0,0,0,,Rent on his one-bedroom apartment took
+Dialogue: 0,0:02:27.96,0:02:28.46,Default,,0,0,0,,$950.
+Dialogue: 0,0:02:28.46,0:02:33.01,Default,,0,0,0,,He cooked at home and kept the old car.
+Dialogue: 0,0:02:33.19,0:02:34.82,Default,,0,0,0,,And every month,
+Dialogue: 0,0:02:34.82,0:02:36.46,Default,,0,0,0,,before anything else,
+Dialogue: 0,0:02:36.46,0:02:38.09,Default,,0,0,0,,he saved $1,400.
+Dialogue: 0,0:02:38.09,0:02:41.89,Default,,0,0,0,,That was thirty-nine percent of his pay.
+Dialogue: 0,0:02:42.07,0:02:44.72,Default,,0,0,0,,The transfer left his account on payday,
+Dialogue: 0,0:02:44.72,0:02:45.10,Default,,0,0,0,,automatically,
+Dialogue: 0,0:02:45.10,0:02:48.13,Default,,0,0,0,,before he could talk himself out of it.
+Dialogue: 0,0:02:48.31,0:02:51.18,Default,,0,0,0,,Carter called men like Michael small
+Dialogue: 0,0:02:51.18,0:02:51.65,Default,,0,0,0,,thinkers.
+Dialogue: 0,0:02:51.65,0:02:55.00,Default,,0,0,0,,Michael called men like Carter one bad
+Dialogue: 0,0:02:55.00,0:02:56.44,Default,,0,0,0,,year from disaster.
+Dialogue: 0,0:02:56.62,0:02:59.62,Default,,0,0,0,,One balance sheet was built to impress
+Dialogue: 0,0:02:59.62,0:03:00.05,Default,,0,0,0,,people.
+Dialogue: 0,0:03:00.05,0:03:03.06,Default,,0,0,0,,The other was built to survive people.
+Dialogue: 0,0:03:03.24,0:03:05.99,Default,,0,0,0,,Michael quit Carter's company that spring
+Dialogue: 0,0:03:05.99,0:03:09.21,Default,,0,0,0,,and took a job managing rental buildings
+Dialogue: 0,0:03:09.21,0:03:10.59,Default,,0,0,0,,for other owners.
+Dialogue: 0,0:03:10.77,0:03:12.92,Default,,0,0,0,,It was unglamorous work:
+Dialogue: 0,0:03:12.92,0:03:14.00,Default,,0,0,0,,leaking pipes,
+Dialogue: 0,0:03:14.00,0:03:15.07,Default,,0,0,0,,late rent,
+Dialogue: 0,0:03:15.07,0:03:16.15,Default,,0,0,0,,broken boilers.
+Dialogue: 0,0:03:16.15,0:03:19.38,Default,,0,0,0,,He learned every dollar of it.
+Dialogue: 0,0:03:19.86,0:03:22.07,Default,,0,0,0,,Year one was boring.
+Dialogue: 0,0:03:22.07,0:03:24.28,Default,,0,0,0,,Year two was boring.
+Dialogue: 0,0:03:24.28,0:03:25.93,Default,,0,0,0,,By year three,
+Dialogue: 0,0:03:25.93,0:03:28.69,Default,,0,0,0,,boring had quietly become $50,000.
+Dialogue: 0,0:03:28.88,0:03:31.85,Default,,0,0,0,,He bought a small duplex with his saved
+Dialogue: 0,0:03:31.85,0:03:32.22,Default,,0,0,0,,deposit,
+Dialogue: 0,0:03:32.22,0:03:33.71,Default,,0,0,0,,lived in one half,
+Dialogue: 0,0:03:33.71,0:03:35.20,Default,,0,0,0,,and rented the other.
+Dialogue: 0,0:03:35.38,0:03:37.78,Default,,0,0,0,,The rent covered most of his mortgage.
+Dialogue: 0,0:03:37.78,0:03:41.20,Default,,0,0,0,,He fixed what he could and saved what he earned.
+Dialogue: 0,0:03:41.38,0:03:42.64,Default,,0,0,0,,By year five,
+Dialogue: 0,0:03:42.64,0:03:45.16,Default,,0,0,0,,owners trusted him with forty rental
+Dialogue: 0,0:03:45.16,0:03:45.58,Default,,0,0,0,,units,
+Dialogue: 0,0:03:45.58,0:03:48.95,Default,,0,0,0,,because his reports were honest and on time.
+Dialogue: 0,0:03:49.13,0:03:52.62,Default,,0,0,0,,That was when Anne joined as his
+Dialogue: 0,0:03:52.62,0:03:53.62,Default,,0,0,0,,operations partner,
+Dialogue: 0,0:03:53.62,0:03:56.62,Default,,0,0,0,,and immediately found money leaking everywhere.
+Dialogue: 0,0:03:56.80,0:03:58.19,Default,,0,0,0,,Anne renegotiated contracts,
+Dialogue: 0,0:03:58.19,0:03:59.12,Default,,0,0,0,,fired nobody,
+Dialogue: 0,0:03:59.12,0:04:02.84,Default,,0,0,0,,and treated every repair bill like it was
+Dialogue: 0,0:04:02.84,0:04:04.24,Default,,0,0,0,,her own money.
+Dialogue: 0,0:04:04.42,0:04:07.76,Default,,0,0,0,,Owners began recommending them to other
+Dialogue: 0,0:04:07.76,0:04:08.31,Default,,0,0,0,,owners,
+Dialogue: 0,0:04:08.31,0:04:09.43,Default,,0,0,0,,because boring,
+Dialogue: 0,0:04:09.43,0:04:12.76,Default,,0,0,0,,honest reports are rarer than genius.
+Dialogue: 0,0:04:12.94,0:04:15.22,Default,,0,0,0,,Together they made one rule:
+Dialogue: 0,0:04:15.22,0:04:17.04,Default,,0,0,0,,no debt for growth,
+Dialogue: 0,0:04:17.04,0:04:20.68,Default,,0,0,0,,and always six months of costs in cash.
+Dialogue: 0,0:04:20.86,0:04:24.04,Default,,0,0,0,,Banks offered them loans to grow faster.
+Dialogue: 0,0:04:24.04,0:04:24.94,Default,,0,0,0,,They smiled,
+Dialogue: 0,0:04:24.94,0:04:26.76,Default,,0,0,0,,said no thank you,
+Dialogue: 0,0:04:26.76,0:04:28.12,Default,,0,0,0,,and grew slower.
+Dialogue: 0,0:04:28.30,0:04:29.30,Default,,0,0,0,,Across town,
+Dialogue: 0,0:04:29.30,0:04:32.29,Default,,0,0,0,,Carter borrowed again to finish his
+Dialogue: 0,0:04:32.29,0:04:33.28,Default,,0,0,0,,prestige tower,
+Dialogue: 0,0:04:33.28,0:04:35.77,Default,,0,0,0,,certain rents would rise forever.
+Dialogue: 0,0:04:35.95,0:04:39.30,Default,,0,0,0,,Every loan made the empire look bigger.
+Dialogue: 0,0:04:39.30,0:04:42.16,Default,,0,0,0,,Every loan also made the fall,
+Dialogue: 0,0:04:42.16,0:04:44.07,Default,,0,0,0,,if it came, faster.
+Dialogue: 0,0:04:44.25,0:04:47.31,Default,,0,0,0,,Michael's whole company fit on one page
+Dialogue: 0,0:04:47.31,0:04:48.19,Default,,0,0,0,,each month:
+Dialogue: 0,0:04:48.19,0:04:49.06,Default,,0,0,0,,money in,
+Dialogue: 0,0:04:49.06,0:04:50.81,Default,,0,0,0,,money out, money kept.
+Dialogue: 0,0:04:50.99,0:04:52.38,Default,,0,0,0,,By year eight,
+Dialogue: 0,0:04:52.38,0:04:55.16,Default,,0,0,0,,they owned three small buildings outright
+Dialogue: 0,0:04:55.16,0:04:58.40,Default,,0,0,0,,and managed hundreds of homes for others.
+Dialogue: 0,0:04:58.58,0:05:00.64,Default,,0,0,0,,He still kept the notebook.
+Dialogue: 0,0:05:00.64,0:05:01.87,Default,,0,0,0,,Not for revenge.
+Dialogue: 0,0:05:01.87,0:05:05.58,Default,,0,0,0,,As a reminder of what a salary cannot measure.
+Dialogue: 0,0:05:05.76,0:05:06.63,Default,,0,0,0,,Two curves,
+Dialogue: 0,0:05:06.63,0:05:07.50,Default,,0,0,0,,ten years.
+Dialogue: 0,0:05:07.50,0:05:09.68,Default,,0,0,0,,One climbed like a rocket.
+Dialogue: 0,0:05:09.68,0:05:12.29,Default,,0,0,0,,The other climbed like a staircase.
+Dialogue: 0,0:05:12.47,0:05:14.26,Default,,0,0,0,,Then the weather changed,
+Dialogue: 0,0:05:14.26,0:05:15.16,Default,,0,0,0,,for everybody,
+Dialogue: 0,0:05:15.16,0:05:16.50,Default,,0,0,0,,all at once.
+Dialogue: 0,0:05:16.98,0:05:18.61,Default,,0,0,0,,Interest rates rose,
+Dialogue: 0,0:05:18.61,0:05:20.24,Default,,0,0,0,,and rose again.
+Dialogue: 0,0:05:20.24,0:05:21.32,Default,,0,0,0,,Carter's loans,
+Dialogue: 0,0:05:21.32,0:05:22.96,Default,,0,0,0,,cheap for years,
+Dialogue: 0,0:05:22.96,0:05:25.13,Default,,0,0,0,,suddenly cost a fortune.
+Dialogue: 0,0:05:25.31,0:05:28.12,Default,,0,0,0,,His prestige tower stalled half-finished,
+Dialogue: 0,0:05:28.12,0:05:30.36,Default,,0,0,0,,too expensive to complete,
+Dialogue: 0,0:05:30.36,0:05:32.61,Default,,0,0,0,,too costly to abandon.
+Dialogue: 0,0:05:32.79,0:05:34.85,Default,,0,0,0,,The bank froze his credit line.
+Dialogue: 0,0:05:34.85,0:05:37.26,Default,,0,0,0,,For the first time in his life,
+Dialogue: 0,0:05:37.26,0:05:38.98,Default,,0,0,0,,Carter heard the word no.
+Dialogue: 0,0:05:39.16,0:05:43.08,Default,,0,0,0,,Behind the numbers were two thousand
+Dialogue: 0,0:05:43.08,0:05:43.73,Default,,0,0,0,,employees:
+Dialogue: 0,0:05:43.73,0:05:44.38,Default,,0,0,0,,cleaners,
+Dialogue: 0,0:05:44.38,0:05:45.04,Default,,0,0,0,,managers,
+Dialogue: 0,0:05:45.04,0:05:46.35,Default,,0,0,0,,builders, families.
+Dialogue: 0,0:05:46.52,0:05:49.25,Default,,0,0,0,,Emma walked past employees carrying boxes
+Dialogue: 0,0:05:49.25,0:05:49.70,Default,,0,0,0,,home,
+Dialogue: 0,0:05:49.70,0:05:53.78,Default,,0,0,0,,and understood the debt was never just a number.
+Dialogue: 0,0:05:53.96,0:05:54.39,Default,,0,0,0,,Emma,
+Dialogue: 0,0:05:54.39,0:05:56.54,Default,,0,0,0,,now working in the company,
+Dialogue: 0,0:05:56.54,0:05:59.99,Default,,0,0,0,,opened the real books for the first time.
+Dialogue: 0,0:06:00.17,0:06:00.62,Default,,0,0,0,,Father,
+Dialogue: 0,0:06:00.62,0:06:04.21,Default,,0,0,0,,we owe more than everything is worth, she
+Dialogue: 0,0:06:04.21,0:06:04.66,Default,,0,0,0,,said.
+Dialogue: 0,0:06:04.66,0:06:06.45,Default,,0,0,0,,Carter had no answer.
+Dialogue: 0,0:06:06.63,0:06:07.56,Default,,0,0,0,,Across town,
+Dialogue: 0,0:06:07.56,0:06:10.34,Default,,0,0,0,,Michael's company felt the same storm,
+Dialogue: 0,0:06:10.34,0:06:13.12,Default,,0,0,0,,and simply opened its cash reserve.
+Dialogue: 0,0:06:13.31,0:06:14.33,Default,,0,0,0,,No layoffs.
+Dialogue: 0,0:06:14.33,0:06:15.35,Default,,0,0,0,,No panic.
+Dialogue: 0,0:06:15.35,0:06:16.38,Default,,0,0,0,,Boring money,
+Dialogue: 0,0:06:16.38,0:06:17.91,Default,,0,0,0,,it turns out,
+Dialogue: 0,0:06:17.91,0:06:19.44,Default,,0,0,0,,is storm money.
+Dialogue: 0,0:06:19.62,0:06:22.50,Default,,0,0,0,,Carter's board searched for someone who
+Dialogue: 0,0:06:22.50,0:06:23.46,Default,,0,0,0,,understood buildings,
+Dialogue: 0,0:06:23.46,0:06:24.42,Default,,0,0,0,,cash flow,
+Dialogue: 0,0:06:24.42,0:06:26.81,Default,,0,0,0,,and the company's own tenants.
+Dialogue: 0,0:06:27.00,0:06:28.77,Default,,0,0,0,,One name kept coming up,
+Dialogue: 0,0:06:28.77,0:06:32.69,Default,,0,0,0,,and Emma was the one who finally said it out loud.
+Dialogue: 0,0:06:32.87,0:06:36.16,Default,,0,0,0,,Carter stared at the phone for a long
+Dialogue: 0,0:06:36.16,0:06:36.57,Default,,0,0,0,,time.
+Dialogue: 0,0:06:36.57,0:06:37.80,Default,,0,0,0,,Pride is heavy,
+Dialogue: 0,0:06:37.80,0:06:39.85,Default,,0,0,0,,especially when it is sinking.
+Dialogue: 0,0:06:40.03,0:06:40.79,Default,,0,0,0,,That evening,
+Dialogue: 0,0:06:40.79,0:06:43.42,Default,,0,0,0,,the millionaire walked to the small office
+Dialogue: 0,0:06:43.42,0:06:46.06,Default,,0,0,0,,of the man he had thrown out.
+Dialogue: 0,0:06:46.54,0:06:48.10,Default,,0,0,0,,There was a knock.
+Dialogue: 0,0:06:48.10,0:06:49.26,Default,,0,0,0,,Michael looked up,
+Dialogue: 0,0:06:49.26,0:06:51.99,Default,,0,0,0,,and ten years stood in his doorway.
+Dialogue: 0,0:06:52.17,0:06:53.39,Default,,0,0,0,,Carter sat down,
+Dialogue: 0,0:06:53.39,0:06:55.83,Default,,0,0,0,,placed his folder on his knees,
+Dialogue: 0,0:06:55.83,0:06:59.09,Default,,0,0,0,,and swallowed what was left of his pride.
+Dialogue: 0,0:06:59.27,0:07:01.36,Default,,0,0,0,,Save my company, he said.
+Dialogue: 0,0:07:01.36,0:07:01.78,Default,,0,0,0,,Please.
+Dialogue: 0,0:07:01.78,0:07:04.70,Default,,0,0,0,,Two thousand people will lose their jobs.
+Dialogue: 0,0:07:05.50,0:07:07.44,Default,,0,0,0,,Michael felt no triumph.
+Dialogue: 0,0:07:07.44,0:07:11.81,Default,,0,0,0,,He opened the folder and read every page, twice.
+Dialogue: 0,0:07:11.99,0:07:15.09,Default,,0,0,0,,The numbers were worse than the newspapers
+Dialogue: 0,0:07:15.09,0:07:15.54,Default,,0,0,0,,knew,
+Dialogue: 0,0:07:15.54,0:07:18.20,Default,,0,0,0,,but they were not beyond saving.
+Dialogue: 0,0:07:18.38,0:07:20.66,Default,,0,0,0,,I will help, Michael said.
+Dialogue: 0,0:07:20.66,0:07:22.49,Default,,0,0,0,,But on three conditions,
+Dialogue: 0,0:07:22.49,0:07:24.77,Default,,0,0,0,,and they are not negotiable.
+Dialogue: 0,0:07:24.95,0:07:25.42,Default,,0,0,0,,First,
+Dialogue: 0,0:07:25.42,0:07:27.29,Default,,0,0,0,,sell the prestige tower.
+Dialogue: 0,0:07:27.29,0:07:30.56,Default,,0,0,0,,Your monument is eating the company alive.
+Dialogue: 0,0:07:30.74,0:07:31.14,Default,,0,0,0,,Second,
+Dialogue: 0,0:07:31.14,0:07:33.54,Default,,0,0,0,,you step down as chief executive.
+Dialogue: 0,0:07:33.54,0:07:34.34,Default,,0,0,0,,The board,
+Dialogue: 0,0:07:34.34,0:07:35.14,Default,,0,0,0,,not pride,
+Dialogue: 0,0:07:35.14,0:07:36.74,Default,,0,0,0,,runs this company now.
+Dialogue: 0,0:07:36.92,0:07:37.42,Default,,0,0,0,,Third,
+Dialogue: 0,0:07:37.42,0:07:39.43,Default,,0,0,0,,employees are protected first.
+Dialogue: 0,0:07:39.43,0:07:42.94,Default,,0,0,0,,Owners and banks take their losses before
+Dialogue: 0,0:07:42.94,0:07:43.94,Default,,0,0,0,,families do.
+Dialogue: 0,0:07:44.12,0:07:46.02,Default,,0,0,0,,Carter stared at the board.
+Dialogue: 0,0:07:46.02,0:07:50.19,Default,,0,0,0,,Everything he had built his name on was on that list.
+Dialogue: 0,0:07:50.37,0:07:53.13,Default,,0,0,0,,Then the millionaire picked up the pen,
+Dialogue: 0,0:07:53.13,0:07:56.28,Default,,0,0,0,,and signed away his empire to save it.
+Dialogue: 0,0:07:56.46,0:07:57.69,Default,,0,0,0,,They shook hands.
+Dialogue: 0,0:07:57.69,0:07:58.91,Default,,0,0,0,,Not as enemies,
+Dialogue: 0,0:07:58.91,0:08:00.13,Default,,0,0,0,,not as family.
+Dialogue: 0,0:08:00.13,0:08:03.81,Default,,0,0,0,,As two men who finally read the same numbers.
+Dialogue: 0,0:08:04.29,0:08:06.61,Default,,0,0,0,,The rescue was not magic.
+Dialogue: 0,0:08:06.61,0:08:08.94,Default,,0,0,0,,It was Michael's boring playbook,
+Dialogue: 0,0:08:08.94,0:08:10.79,Default,,0,0,0,,applied to a giant.
+Dialogue: 0,0:08:10.97,0:08:12.85,Default,,0,0,0,,The prestige tower was sold,
+Dialogue: 0,0:08:12.85,0:08:14.72,Default,,0,0,0,,finished by its new owner,
+Dialogue: 0,0:08:14.72,0:08:16.96,Default,,0,0,0,,and the debt began to shrink.
+Dialogue: 0,0:08:17.14,0:08:18.45,Default,,0,0,0,,Creditors took losses,
+Dialogue: 0,0:08:18.45,0:08:19.75,Default,,0,0,0,,owners took losses,
+Dialogue: 0,0:08:19.75,0:08:23.22,Default,,0,0,0,,and the two thousand jobs were protected first.
+Dialogue: 0,0:08:23.40,0:08:25.14,Default,,0,0,0,,Month by month,
+Dialogue: 0,0:08:25.14,0:08:28.03,Default,,0,0,0,,the red numbers turned amber,
+Dialogue: 0,0:08:28.03,0:08:29.19,Default,,0,0,0,,then green.
+Dialogue: 0,0:08:29.19,0:08:29.76,Default,,0,0,0,,Smaller,
+Dialogue: 0,0:08:29.76,0:08:30.92,Default,,0,0,0,,honest, alive.
+Dialogue: 0,0:08:31.10,0:08:32.38,Default,,0,0,0,,Carter visited once,
+Dialogue: 0,0:08:32.38,0:08:34.52,Default,,0,0,0,,sat in the plain office,
+Dialogue: 0,0:08:34.52,0:08:37.93,Default,,0,0,0,,and said the coffee was better than his
+Dialogue: 0,0:08:37.93,0:08:38.36,Default,,0,0,0,,boardroom's.
+Dialogue: 0,0:08:38.54,0:08:39.69,Default,,0,0,0,,A year later,
+Dialogue: 0,0:08:39.69,0:08:41.62,Default,,0,0,0,,Emma came to Michael's office,
+Dialogue: 0,0:08:41.62,0:08:45.08,Default,,0,0,0,,to the same doorway her father had stood in.
+Dialogue: 0,0:08:45.26,0:08:47.68,Default,,0,0,0,,You were never too poor, she said.
+Dialogue: 0,0:08:47.68,0:08:51.12,Default,,0,0,0,,We were too blind to see what you were building.
+Dialogue: 0,0:08:51.30,0:08:52.78,Default,,0,0,0,,The company survived,
+Dialogue: 0,0:08:52.78,0:08:54.26,Default,,0,0,0,,smaller and honest,
+Dialogue: 0,0:08:54.26,0:08:57.72,Default,,0,0,0,,and Michael went back to his boring,
+Dialogue: 0,0:08:57.72,0:08:58.70,Default,,0,0,0,,beautiful work.
+Dialogue: 0,0:08:58.88,0:08:59.91,Default,,0,0,0,,No revenge.
+Dialogue: 0,0:08:59.91,0:09:00.93,Default,,0,0,0,,No gloating.
+Dialogue: 0,0:09:00.93,0:09:02.98,Default,,0,0,0,,Just two balance sheets,
+Dialogue: 0,0:09:02.98,0:09:05.03,Default,,0,0,0,,finally telling the truth.
+Dialogue: 0,0:09:05.21,0:09:07.57,Default,,0,0,0,,Michael kept the ring box too,
+Dialogue: 0,0:09:07.57,0:09:09.14,Default,,0,0,0,,not as a wound,
+Dialogue: 0,0:09:09.14,0:09:12.28,Default,,0,0,0,,but as proof that rejection can be tuition.
+Dialogue: 0,0:09:12.76,0:09:13.62,Default,,0,0,0,,Lesson one:
+Dialogue: 0,0:09:13.62,0:09:15.78,Default,,0,0,0,,a salary is a snapshot.
+Dialogue: 0,0:09:15.78,0:09:17.94,Default,,0,0,0,,Cash flow is the movie.
+Dialogue: 0,0:09:17.94,0:09:19.23,Default,,0,0,0,,Judge the movie,
+Dialogue: 0,0:09:19.23,0:09:20.52,Default,,0,0,0,,not the photo.
+Dialogue: 0,0:09:20.71,0:09:21.68,Default,,0,0,0,,Lesson two:
+Dialogue: 0,0:09:21.68,0:09:24.13,Default,,0,0,0,,debt makes empires look bigger,
+Dialogue: 0,0:09:24.13,0:09:25.60,Default,,0,0,0,,and fall faster.
+Dialogue: 0,0:09:25.60,0:09:28.05,Default,,0,0,0,,Borrowed size is not strength.
+Dialogue: 0,0:09:28.23,0:09:29.29,Default,,0,0,0,,Lesson three:
+Dialogue: 0,0:09:29.29,0:09:31.42,Default,,0,0,0,,boring money survives storms.
+Dialogue: 0,0:09:31.42,0:09:32.49,Default,,0,0,0,,Save first,
+Dialogue: 0,0:09:32.49,0:09:33.02,Default,,0,0,0,,automatically,
+Dialogue: 0,0:09:33.02,0:09:36.75,Default,,0,0,0,,and let time do the heavy lifting.
+Dialogue: 0,0:09:36.93,0:09:39.76,Default,,0,0,0,,Michael never became the richest man in
+Dialogue: 0,0:09:39.76,0:09:40.57,Default,,0,0,0,,the room.
+Dialogue: 0,0:09:40.57,0:09:43.40,Default,,0,0,0,,He became the man the room called.
+Dialogue: 0,0:09:43.58,0:09:46.40,Default,,0,0,0,,Carter judged Michael by what he earned.
+Dialogue: 0,0:09:46.40,0:09:49.63,Default,,0,0,0,,Life judged them both by what they kept.
+Dialogue: 0,0:09:49.81,0:09:51.98,Default,,0,0,0,,So tell me in the comments:
+Dialogue: 0,0:09:51.98,0:09:54.16,Default,,0,0,0,,would you have saved his company?
