@@ -64,6 +64,11 @@ echo "input frames: ${IN_W}x${IN_H} @ ${FPS} fps, pattern $PATTERN"
 
 # Audio may ship as base64 text (connector pushes are UTF-8 only).
 AUDIO=""
+# Split base64 parts (connector request-size limit): reassemble first.
+if ls "projects/$PROJECT"/audio.mp3.b64.part* >/dev/null 2>&1; then
+  cat "projects/$PROJECT"/audio.mp3.b64.part* > "projects/$PROJECT/audio.mp3.b64"
+  echo "reassembled audio.mp3.b64 from parts"
+fi
 for ext in wav mp3; do
   if [ ! -f "projects/$PROJECT/audio.$ext" ] && [ -f "projects/$PROJECT/audio.$ext.b64" ]; then
     base64 -d "projects/$PROJECT/audio.$ext.b64" > "projects/$PROJECT/audio.$ext"
