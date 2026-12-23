@@ -1,0 +1,27 @@
+name: Cleanup render release
+
+# Muse pushes cleanup-request.json after downloading + QC-ing the finished
+# video. This workflow then deletes that release and its tag automatically,
+# so the finished video never stays public in the repo.
+# cleanup-request.json format: {"tag":"render-<project>-<run_id>"}
+
+on:
+  push:
+    paths:
+      - cleanup-request.json
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete requested release and tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(python3 -c "import json;print(json.load(open('cleanup-request.json'))['tag'])")
+          echo "Deleting release: $TAG"
+          gh release delete "$TAG" --yes --cleanup-tag || echo "Release already gone: $TAG"
