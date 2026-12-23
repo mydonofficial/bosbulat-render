@@ -265,6 +265,7 @@ room(120, '#dce8f0', '#9ab0bc', '#3e6a7a');
 windowAt(115.6, 3.6, 2.5, 2.9, '#cfeaf7'); windowAt(118.6, 3.6, 2.5, 2.9, '#cfeaf7');
 stationSigns.push(sign(['HARBORLINE MANAGEMENT'], '#1f3355', '#ffffff', 4.6, 0.78, 117.8, 4.42, -4.3));
 deskAt(120, -3.1, '#6a7a86', 3.8); chairAt(120, -4.0, '#3a4a5a');
+chairAt(119.05, -4.0, '#3a4a5a'); chairAt(120.95, -4.0, '#3a4a5a'); // v2: chairs under BOTH seated slots (±0.95), not just centre
 plantAt(114.9, -3.5, 1.05); lampAt(125.6, -3.5);
 dataBoard('units', ['40 UNITS', 'MANAGED'], '#ffffff', '#0e7c86', 121.6, 3.4, 3.2, 1.9);
 dataBoard('reserve', ['NO DEBT', 'CASH RESERVE'], '#ffffff', '#2e7d5b', 121.6, 2.95, 3.4, 1.95);
@@ -287,7 +288,7 @@ room(144, '#e4e0d4', '#7a7264', '#4a4a6a');
 windowAt(139.6, 3.7, 2.4, 2.9, '#cfeaf7'); windowAt(148.4, 3.7, 2.4, 2.9, '#cfeaf7');
 stationSigns.push(sign(['CARTER PROPERTIES'], '#26262e', '#ffe9a8', 4.4, 0.8, 144, 4.62, -4.6));
 { const t = deskAt(144, -3.0, '#4a3a2c', 6.4); t.scale.z = 1.5; }
-for (const dx of [-2.4, -0.8, 0.8, 2.4]) chairAt(144 + dx, -3.95, '#3a3f52'); // far side: backs never halo cast heads
+for (const dx of [-2.4, -1.6, -0.8, 0.8, 1.6, 2.4]) chairAt(144 + dx, -3.95, '#3a3f52'); // far side; v2: ±1.6 chairs under seated board slots
 plantAt(138.8, -3.5, 1.1); plantAt(149.4, -3.5, 1.1);
 dataBoard('debt', ['$80M EMPIRE', '$96M DEBT'], '#ffffff', '#b8282b', 144.4, 3.0, 4.0, 2.1);
 dataBoard('storm', ['CREDIT FROZEN', '2,000 JOBS AT RISK'], '#2b2f3d', '#ffe9a8', 144, 3.9, 5.2, 1.9);

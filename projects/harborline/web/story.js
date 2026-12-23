@@ -77,10 +77,20 @@ export const actorsAt = (f, T) => {
       ...(ex.pose ? { pose: ex.pose } : {}), ...(ex.propL ? { propL: ex.propL } : {}),
       ...(ex.propR ? { propR: ex.propR } : {}), ...(ex.look !== undefined ? { look: ex.look } : {}),
       ...(walk !== null ? { walk } : {}) };
+    // SEATED LEGS FIX (v2, yarman 2026-12-23): pose "sit" draws thighs/shins/
+    // shoes BELOW the seat origin (to +158 design units). The old staging
+    // translated the seat to canvas y=975, so the legs fell off the bottom
+    // of the 1000-unit card canvas and every seated character was cut at
+    // the waist behind open-leg desks. Now: seat at canvas y=760 (legs and
+    // shoes fully inside the card), seated scale 1.25, card bottom y=-0.24
+    // so seat height = 0.67 (on the chair seat), shoe soles land at y=0.00
+    // on the floor visible under the desk, and the torso reads above the
+    // desktop with hold/clasp hands at desktop level.
+    const sit = ex.pose === 'sit';
     return { key: who + JSON.stringify(opts),
-      draw: (pn) => { pn.g.translate(300, 975); pn.g.scale(1.12, 1.12); T.rick(pn.g, CAST[who], opts); },
-      x, y: (ex.y ?? 0.02) + Math.max(0, hop), z: ex.z ?? -1.1, ground: 0.02,
-      tint: '#ffffff', flip: !!ex.flip, s: (ex.s || 1) * 1.35 * (ex.pose === 'sit' ? 1.3 : 1) }; // landscape cast scale; seated cards read small, scale up
+      draw: (pn) => { pn.g.translate(300, sit ? 760 : 975); pn.g.scale(1.12, 1.12); T.rick(pn.g, CAST[who], opts); },
+      x, y: (sit ? -0.24 : (ex.y ?? 0.02)) + Math.max(0, hop), z: ex.z ?? -1.1, ground: 0.02,
+      tint: '#ffffff', flip: !!ex.flip, s: (ex.s || 1) * 1.35 * (sit ? 1.25 : 1) }; // landscape cast scale
   });
 };
 export const fxAt = () => [];
