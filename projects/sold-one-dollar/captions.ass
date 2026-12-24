@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Noto Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:02.24,W,,0,0,0,,{\pos(540,1400)}He sold his company for
+Dialogue: 0,0:00:02.24,0:00:04.36,W,,0,0,0,,{\pos(540,1400)}one dollar. It was the
+Dialogue: 0,0:00:04.36,0:00:06.48,W,,0,0,0,,{\pos(540,1400)}smartest deal of his life.
+Dialogue: 0,0:00:07.03,0:00:09.19,W,,0,0,0,,{\pos(540,1400)}Robert built\Nhis factory for
+Dialogue: 0,0:00:09.19,0:00:11.36,W,,0,0,0,,{\pos(540,1400)}twenty-five years.\NThen the orders
+Dialogue: 0,0:00:11.36,0:00:13.52,W,,0,0,0,,{\pos(540,1400)}stopped, and\Nthe machines went
+Dialogue: 0,0:00:13.52,0:00:15.25,W,,0,0,0,,{\pos(540,1400)}silent, one by one.
+Dialogue: 0,0:00:15.80,0:00:18.03,W,,0,0,0,,{\pos(540,1400)}The company\Nowed four million
+Dialogue: 0,0:00:18.03,0:00:20.27,W,,0,0,0,,{\pos(540,1400)}dollars. The\Ndebt alone ate
+Dialogue: 0,0:00:20.27,0:00:22.95,W,,0,0,0,,{\pos(540,1400)}sixty thousand dollars\Nevery single month.
+Dialogue: 0,0:00:23.50,0:00:25.74,W,,0,0,0,,{\pos(540,1400)}Buyers offered\Nmillions, but only
+Dialogue: 0,0:00:25.74,0:00:27.98,W,,0,0,0,,{\pos(540,1400)}for the machines. His two
+Dialogue: 0,0:00:27.98,0:00:30.22,W,,0,0,0,,{\pos(540,1400)}hundred workers\Nwould lose everything.
+Dialogue: 0,0:00:30.77,0:00:33.01,W,,0,0,0,,{\pos(540,1400)}Then a\Nyoung investor offered
+Dialogue: 0,0:00:33.01,0:00:35.25,W,,0,0,0,,{\pos(540,1400)}one dollar, and took the
+Dialogue: 0,0:00:35.25,0:00:37.04,W,,0,0,0,,{\pos(540,1400)}debt, the factory, and
+Dialogue: 0,0:00:37.04,0:00:38.83,W,,0,0,0,,{\pos(540,1400)}all two hundred workers.
+Dialogue: 0,0:00:39.38,0:00:41.69,W,,0,0,0,,{\pos(540,1400)}But Robert kept the land
+Dialogue: 0,0:00:41.69,0:00:43.99,W,,0,0,0,,{\pos(540,1400)}under the\Nfactory, and leased
+Dialogue: 0,0:00:43.99,0:00:45.84,W,,0,0,0,,{\pos(540,1400)}it back for thirty
+Dialogue: 0,0:00:45.84,0:00:47.68,W,,0,0,0,,{\pos(540,1400)}thousand dollars a month.
+Dialogue: 0,0:00:48.23,0:00:50.54,W,,0,0,0,,{\pos(540,1400)}One year\Nlater, the factory
+Dialogue: 0,0:00:50.54,0:00:52.84,W,,0,0,0,,{\pos(540,1400)}was profitable\Nagain. Robert collected
+Dialogue: 0,0:00:52.84,0:00:54.69,W,,0,0,0,,{\pos(540,1400)}rent, with zero debt.
+Dialogue: 0,0:00:55.24,0:00:57.35,W,,0,0,0,,{\pos(540,1400)}He didn't sell his company
+Dialogue: 0,0:00:57.35,0:00:59.46,W,,0,0,0,,{\pos(540,1400)}for a dollar. He sold
+Dialogue: 0,0:00:59.46,0:01:01.99,W,,0,0,0,,{\pos(540,1400)}his problem, and\Nkept the asset.
+Dialogue: 0,0:01:02.54,0:01:04.94,W,,0,0,0,,{\pos(540,1400)}Sometimes the\Nsmartest price is
+Dialogue: 0,0:01:04.94,0:01:07.33,W,,0,0,0,,{\pos(540,1400)}the one that sets you
+Dialogue: 0,0:01:07.33,0:01:09.73,W,,0,0,0,,{\pos(540,1400)}free. Would you sell your
+Dialogue: 0,0:01:09.73,0:01:11.65,W,,0,0,0,,{\pos(540,1400)}company for one dollar?
