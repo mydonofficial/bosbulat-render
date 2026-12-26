@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Noto Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:02.64,W,,0,0,0,,{\pos(540,1400)}After losing\Nsixteen to zero,
+Dialogue: 0,0:00:02.64,0:00:04.82,W,,0,0,0,,{\pos(540,1400)}Donald smiled and said,
+Dialogue: 0,0:00:04.82,0:00:06.92,W,,0,0,0,,{\pos(540,1400)}'This is not a loss.
+Dialogue: 0,0:00:06.92,0:00:09.51,W,,0,0,0,,{\pos(540,1400)}This is a delayed win.'
+Dialogue: 0,0:00:09.63,0:00:10.93,W,,0,0,0,,{\pos(540,1400)}Three months earlier,
+Dialogue: 0,0:00:10.93,0:00:13.61,W,,0,0,0,,{\pos(540,1400)}Donald was\Na successful investor.
+Dialogue: 0,0:00:13.61,0:00:15.72,W,,0,0,0,,{\pos(540,1400)}Persistence had\Nmade him rich,
+Dialogue: 0,0:00:15.72,0:00:17.47,W,,0,0,0,,{\pos(540,1400)}so he bought MU,
+Dialogue: 0,0:00:17.47,0:00:20.35,W,,0,0,0,,{\pos(540,1400)}a famous club\Nwith a glorious past.
+Dialogue: 0,0:00:20.47,0:00:23.15,W,,0,0,0,,{\pos(540,1400)}But Donald knew\Ntrophies, not football.
+Dialogue: 0,0:00:23.15,0:00:26.00,W,,0,0,0,,{\pos(540,1400)}When the coach\Nasked for new players
+Dialogue: 0,0:00:26.00,0:00:27.65,W,,0,0,0,,{\pos(540,1400)}and a new system,
+Dialogue: 0,0:00:27.65,0:00:30.40,W,,0,0,0,,{\pos(540,1400)}Donald said, 'Winners\Ndo not rebuild.
+Dialogue: 0,0:00:30.40,0:00:31.84,W,,0,0,0,,{\pos(540,1400)}Winners believe.'
+Dialogue: 0,0:00:31.96,0:00:35.26,W,,0,0,0,,{\pos(540,1400)}So he spent millions\Non a giant screen,
+Dialogue: 0,0:00:35.26,0:00:37.12,W,,0,0,0,,{\pos(540,1400)}golden seats, and banners,
+Dialogue: 0,0:00:37.12,0:00:39.59,W,,0,0,0,,{\pos(540,1400)}but almost nothing\Non the team.
+Dialogue: 0,0:00:39.59,0:00:41.79,W,,0,0,0,,{\pos(540,1400)}The worse\Nthe results became,
+Dialogue: 0,0:00:41.79,0:00:44.66,W,,0,0,0,,{\pos(540,1400)}the louder he\Nshouted, 'Never give up!'
+Dialogue: 0,0:00:44.78,0:00:47.98,W,,0,0,0,,{\pos(540,1400)}Then came the bottom\Nclub in the league.
+Dialogue: 0,0:00:47.98,0:00:51.16,W,,0,0,0,,{\pos(540,1400)}Four goals. Nine\Ngoals. Sixteen goals.
+Dialogue: 0,0:00:51.16,0:00:52.91,W,,0,0,0,,{\pos(540,1400)}By the final whistle,
+Dialogue: 0,0:00:52.91,0:00:55.54,W,,0,0,0,,{\pos(540,1400)}even the stadium\Nlights looked embarrassed.
+Dialogue: 0,0:00:55.66,0:00:58.56,W,,0,0,0,,{\pos(540,1400)}Afraid of losing\Nhis investors, Donald declared,
+Dialogue: 0,0:00:58.56,0:01:01.80,W,,0,0,0,,{\pos(540,1400)}'We could have\Nlost thirty-two to zero.
+Dialogue: 0,0:01:01.80,0:01:04.20,W,,0,0,0,,{\pos(540,1400)}We only lost sixteen.
+Dialogue: 0,0:01:04.20,0:01:06.08,W,,0,0,0,,{\pos(540,1400)}That is progress.'
+Dialogue: 0,0:01:06.08,0:01:08.12,W,,0,0,0,,{\pos(540,1400)}The investors left
+Dialogue: 0,0:01:08.12,0:01:10.42,W,,0,0,0,,{\pos(540,1400)}before he\Nfinished smiling.
+Dialogue: 0,0:01:10.54,0:01:11.76,W,,0,0,0,,{\pos(540,1400)}The next morning,
+Dialogue: 0,0:01:11.76,0:01:13.64,W,,0,0,0,,{\pos(540,1400)}Donald was selling hats
+Dialogue: 0,0:01:13.64,0:01:15.74,W,,0,0,0,,{\pos(540,1400)}outside the empty stadium:
+Dialogue: 0,0:01:15.74,0:01:18.31,W,,0,0,0,,{\pos(540,1400)}'MUGA. MU Great Again.'
+Dialogue: 0,0:01:18.43,0:01:20.38,W,,0,0,0,,{\pos(540,1400)}Donald never gave up.
+Dialogue: 0,0:01:20.38,0:01:22.00,W,,0,0,0,,{\pos(540,1400)}That was the problem.
+Dialogue: 0,0:01:22.00,0:01:24.04,W,,0,0,0,,{\pos(540,1400)}Tenacity without strategy
+Dialogue: 0,0:01:24.04,0:01:25.48,W,,0,0,0,,{\pos(540,1400)}is not strength.
+Dialogue: 0,0:01:25.48,0:01:28.28,W,,0,0,0,,{\pos(540,1400)}It is just\Nstubbornness with a budget.
