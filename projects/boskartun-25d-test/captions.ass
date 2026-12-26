@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Noto Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:02.35,W,,0,0,0,,{\pos(540,1400)}This is Emma. A flat
+Dialogue: 0,0:00:02.35,0:00:04.96,W,,0,0,0,,{\pos(540,1400)}drawing, in a\Nreal 3D world.
+Dialogue: 0,0:00:05.68,0:00:07.86,W,,0,0,0,,{\pos(540,1400)}She walks\Nthrough the coffee
+Dialogue: 0,0:00:07.86,0:00:10.90,W,,0,0,0,,{\pos(540,1400)}shop, and the\Nlight walks with her.
+Dialogue: 0,0:00:11.62,0:00:13.80,W,,0,0,0,,{\pos(540,1400)}Warm on one side, cool
+Dialogue: 0,0:00:13.80,0:00:16.41,W,,0,0,0,,{\pos(540,1400)}in the shade.\NNo sticker look.
+Dialogue: 0,0:00:17.13,0:00:19.30,W,,0,0,0,,{\pos(540,1400)}Her shadow stays dark at
+Dialogue: 0,0:00:19.30,0:00:21.48,W,,0,0,0,,{\pos(540,1400)}her feet, and softens as
+Dialogue: 0,0:00:21.48,0:00:22.78,W,,0,0,0,,{\pos(540,1400)}it stretches away.
+Dialogue: 0,0:00:23.50,0:00:25.64,W,,0,0,0,,{\pos(540,1400)}That is how a drawing
+Dialogue: 0,0:00:25.64,0:00:28.21,W,,0,0,0,,{\pos(540,1400)}learns to stand\Non the floor.
