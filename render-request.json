@@ -1,7 +1,7 @@
 {
- "project": "boskartun-full3d-test",
- "total_frames": 792,
- "chunks": 12,
+ "project": "boskartun-25d-upgrade",
+ "total_frames": 897,
+ "chunks": 20,
  "fps": 30,
- "request_id": "boskartun-full3d-test-v2"
+ "request_id": "boskartun-25d-upgrade-v1"
 }

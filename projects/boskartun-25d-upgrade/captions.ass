@@ -1,0 +1,26 @@
+[Script Info]
+Title: BosKartun 2.5D upgrade test
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Noto Sans,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.50,W,,0,0,0,,Emma is a flat drawing,
+Dialogue: 0,0:00:02.50,0:00:04.73,W,,0,0,0,,standing in a real street.
+Dialogue: 0,0:00:04.98,0:00:07.77,W,,0,0,0,,The sun warms one side\Nof her,
+Dialogue: 0,0:00:07.77,0:00:10.08,W,,0,0,0,,and shade cools the other.
+Dialogue: 0,0:00:10.33,0:00:12.77,W,,0,0,0,,She walks past the cafe,
+Dialogue: 0,0:00:12.77,0:00:14.90,W,,0,0,0,,through light and shadow,
+Dialogue: 0,0:00:14.90,0:00:18.11,W,,0,0,0,,and her feet stay planted\Non the pavement.
+Dialogue: 0,0:00:18.36,0:00:20.80,W,,0,0,0,,Leaves blur in front,
+Dialogue: 0,0:00:20.80,0:00:23.38,W,,0,0,0,,the street runs deep\Nbehind her,
+Dialogue: 0,0:00:23.38,0:00:25.48,W,,0,0,0,,and Emma stays sharp.
+Dialogue: 0,0:00:25.73,0:00:27.64,W,,0,0,0,,No sticker look.
+Dialogue: 0,0:00:27.64,0:00:29.80,W,,0,0,0,,She belongs in this world.
