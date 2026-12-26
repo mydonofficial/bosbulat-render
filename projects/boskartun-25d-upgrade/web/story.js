@@ -20,7 +20,7 @@ const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const easeIO=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2;
 const lerp=(a,b,t)=>a+(b-a)*t;
 const lerp3=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)];
-export const camAt=f=>{const S=shotAt(f),t=easeIO(clamp((f-S.a)/(S.b-S.a)));
+export const camAt=f=>{const S=shotAt(f),t=easeIO(clamp((f-S.a)/(S.b-S.a)))*0.45; // v2 anti-flicker: camera moves damped to 45%
   return {pos:lerp3(S.cam[0],S.cam[1],t),look:lerp3(S.cam[2],S.cam[3],t),fov:S.cam[4],shot:S};};
 export const emmaAt=f=>{const S=shotAt(f),raw=clamp((f-S.a)/(S.b-S.a));
   // walk: near-constant speed with soft ends (foot plants follow distance)
