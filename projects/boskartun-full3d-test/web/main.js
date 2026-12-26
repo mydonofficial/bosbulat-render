@@ -153,8 +153,8 @@ function makeChair(x,z,ry){
   setG.add(g); return g;
 }
 makeTable(0,0.78);
-makeChair(-0.62,-0.12,0.22);
-makeChair(0.62,-0.12,-0.22);
+makeChair(-0.62,-0.42,0.22);
+makeChair(0.62,-0.42,-0.22);
 // foreground plant left + stool right
 (function(){
   const g=new THREE.Group(); g.position.set(-2.35,0,1.55);
@@ -186,9 +186,64 @@ function makeCharacter(cfg){
     [-1,1].forEach(s=>{ const lap=M(box(0.2,0.6,0.06),cfg.top,s*0.26,1.74,0.35); lap.rotation.z=s*0.35; lap.rotation.x=0.1; body.add(lap); });
   }
   if(cfg.buttons){ for(let i=0;i<3;i++) body.add(M(sph(0.034),0xfff6e0,0,1.78-i*0.24,0.39)); }
+  let skirtStand=null, skirtSit=null;
   if(cfg.skirt){
-    const sk=M(cyl(0.4,0.66,0.72,30),cfg.skirt,0,1.02,0,1.03); sk.scale.z=0.85; body.add(sk);
-    const hem=M(cyl(0.67,0.68,0.07,30),cfg.skirtHem||cfg.skirt,0,0.68,0); hem.scale.z=0.85; body.add(hem);
+    skirtStand=new THREE.Group(); body.add(skirtStand);
+    const sk=M(cyl(0.4,0.66,0.72,30),cfg.skirt,0,1.02,0,1.03); sk.scale.z=0.85; skirtStand.add(sk);
+    const hem=M(cyl(0.67,0.68,0.07,30),cfg.skirtHem||cfg.skirt,0,0.68,0); hem.scale.z=0.85; skirtStand.add(hem);
+    // Seated drape (v2 fix): pose-specific lofted skirt. Front panel lies OVER the
+    // horizontal thighs and falls in front of the knees; sides hang beside the chair
+    // seat (outside its width); back panel drops BEHIND the seat edge, below the
+    // backrest, so she never sits on the skirt. Body-local coords (sit offset -0.42).
+    skirtSit=new THREE.Group(); skirtSit.visible=false; body.add(skirtSit);
+    const rings=[ // rx, frontZ, frontY, sideY, backZ, backY
+      [0.40, 0.34,1.40, 1.38, -0.32,1.39],
+      [0.48, 0.52,1.42, 1.24, -0.40,1.26],
+      [0.54, 0.70,1.30, 1.02, -0.44,1.08],
+      [0.56, 0.74,0.98, 0.80, -0.45,0.94],
+      [0.57, 0.75,0.92, 0.74, -0.46,0.88],
+    ];
+    const SEG=48, pos=[], idx=[];
+    rings.forEach((r,ri)=>{
+      const [rx,fz,fy,sy,bz,by]=r, cz=(fz+bz)/2, rz=(fz-bz)/2;
+      for(let i=0;i<=SEG;i++){
+        const a=i/SEG*Math.PI*2, ca=Math.cos(a), sa=Math.sin(a);
+        const pleat=1+0.018*Math.sin(a*9)*(ri/(rings.length-1));
+        const y=sy+(ca>0?(fy-sy)*Math.pow(ca,0.8):(by-sy)*Math.pow(-ca,0.8));
+        pos.push(rx*sa*pleat, y-1.2, (cz+rz*ca)*pleat);
+      }
+    });
+    for(let ri=0;ri<rings.length-1;ri++) for(let i=0;i<SEG;i++){
+      const a=ri*(SEG+1)+i, b=a+SEG+1;
+      idx.push(a,b,a+1, b,b+1,a+1);
+    }
+    const geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+    geo.setIndex(idx); geo.computeVertexNormals();
+    const sitMat=mat(cfg.skirt); sitMat.side=THREE.DoubleSide;
+    const sitMesh=new THREE.Mesh(geo,sitMat);
+    sitMesh.position.y=1.2; sitMesh.castShadow=true; sitMesh.receiveShadow=true;
+    addOutline(sitMesh,1.03);
+    skirtSit.add(sitMesh);
+    // hem band: darker strip lofted over the last two rings, slightly proud
+    const hemMat=mat(cfg.skirtHem||cfg.skirt); hemMat.side=THREE.DoubleSide;
+    const hpos=[], hidx=[];
+    rings.slice(3).forEach((r,ri)=>{
+      const [rx,fz,fy,sy,bz,by]=r, cz=(fz+bz)/2, rz=(fz-bz)/2;
+      for(let i=0;i<=SEG;i++){
+        const a=i/SEG*Math.PI*2, ca=Math.cos(a), sa=Math.sin(a);
+        const pleat=1+0.018*Math.sin(a*9);
+        const y=sy+(ca>0?(fy-sy)*Math.pow(ca,0.8):(by-sy)*Math.pow(-ca,0.8));
+        hpos.push(rx*1.015*sa*pleat, y-1.2-0.012, (cz+rz*ca)*1.015*pleat);
+      }
+    });
+    for(let i=0;i<SEG;i++){ const a=i,b=a+SEG+1; hidx.push(a,b,a+1,b,b+1,a+1); }
+    const hgeo=new THREE.BufferGeometry();
+    hgeo.setAttribute('position',new THREE.Float32BufferAttribute(hpos,3));
+    hgeo.setIndex(hidx); hgeo.computeVertexNormals();
+    const hemMesh=new THREE.Mesh(hgeo,hemMat);
+    hemMesh.position.y=1.2; hemMesh.castShadow=true; hemMesh.receiveShadow=true;
+    skirtSit.add(hemMesh);
   }
   // head group
   const headG=new THREE.Group(); headG.position.set(0,2.18,0); body.add(headG);
@@ -205,9 +260,9 @@ function makeCharacter(cfg){
     const brow=M(box(0.15,0.035,0.03),cfg.hair,s*0.19,0.62,0.52); brow.rotation.z=-s*0.12; headG.add(brow);
   });
   const nose=M(sph(0.05),cfg.nose||0xe8a87c,0,0.34,0.55); nose.scale.set(0.8,1.1,0.7); headG.add(nose);
-  const smile=new THREE.Mesh(new THREE.TorusGeometry(0.13,0.022,10,24,Math.PI*0.85),
+  const smile=new THREE.Mesh(new THREE.TorusGeometry(0.13,0.018,10,24,Math.PI*0.85),
     new THREE.MeshBasicMaterial({color:0x8a4a3a}));
-  smile.position.set(0,0.3,0.5); smile.scale.set(1,1,0.45); smile.rotation.z=Math.PI+Math.PI*0.075; smile.rotation.x=-0.12; headG.add(smile);
+  smile.position.set(0,0.3,0.482); smile.scale.set(1,1,0.28); smile.rotation.z=Math.PI+Math.PI*0.075; smile.rotation.x=-0.2; headG.add(smile);
   // hair
   const hairG=new THREE.Group(); headG.add(hairG);
   const capTop=M(sph(0.56),cfg.hair,0,0.52,-0.05,1.03); capTop.scale.set(0.99,0.92,0.96); hairG.add(capTop);
@@ -261,7 +316,7 @@ function makeCharacter(cfg){
   }
   const legL=makeLeg(-1), legR=makeLeg(1);
   scene.add(root);
-  return {root,body,headG,armL,armR,legL,legR,cfg};
+  return {root,body,headG,armL,armR,legL,legR,cfg,skirtStand,skirtSit};
 }
 
 const emma = makeCharacter({
@@ -281,6 +336,7 @@ const smooth=v=>{v=clamp01(v);return v*v*(3-2*v);};
 const easeIO=v=>smooth(v);
 const lerp=(a,b,t)=>a+(b-a)*t;
 function resetPose(c){
+  if(c.skirtStand){ c.skirtStand.visible=true; c.skirtSit.visible=false; }
   c.body.position.y=0; c.body.rotation.set(0,0,0);
   c.headG.rotation.set(0,0,0);
   [c.armL,c.armR].forEach(a=>{ a.sh.rotation.set(0,0,a.side*0.14); a.el.rotation.set(-0.18,0,0); a.hand.rotation.set(0,0,0); });
@@ -318,6 +374,7 @@ function walkPose(c,phase,amp){
   c.body.rotation.x = 0.05;
 }
 function sitPose(c,t,gesture){
+  if(c.skirtStand){ c.skirtStand.visible=false; c.skirtSit.visible=true; }
   c.body.position.y = -0.42;
   [c.legL,c.legR].forEach(l=>{
     l.hip.rotation.x = -1.42;          // thigh forward horizontal
@@ -354,7 +411,7 @@ function poseAt(t){
     const w=smooth((lt-0.5)/0.6)*(1-smooth((lt-dur+0.7)/0.6));
     if(w>0){ wave(emma,t); emma.armR.sh.rotation.z*=w; wave(michael,t,michael.armL); michael.armL.sh.rotation.z*=w; }
     emma.headG.rotation.y=0.12; michael.headG.rotation.y=-0.12;
-    setCam(0,2.4,7.7, 0,1.58,0.6);
+    setCam(0,2.6,10.3, 0,1.55,0.6);
   }
   else if(shot.id==='walk'){
     // Emma left->right front lane, Michael right->left back lane; ground-locked speed
@@ -370,7 +427,7 @@ function poseAt(t){
     michael.root.position.set(mx,0,-1.25); michael.root.rotation.y=-Math.PI/2+0.1;
     walkPose(emma,ph,A*ramp); walkPose(michael,ph+0.6,A*ramp);
     emma.headG.rotation.y=-0.25; michael.headG.rotation.y=0.25;
-    setCam(0,2.55,8.6, 0,1.52,0.2);
+    setCam(0,2.65,10.9, 0,1.5,0.2);
   }
   else if(shot.id==='orbit'){
     emma.root.position.set(-0.68,0,0.35); emma.root.rotation.y=0.1;
@@ -380,18 +437,18 @@ function poseAt(t){
     michael.armR.sh.rotation.x=-1.35; michael.armR.el.rotation.x=-0.12;
     michael.headG.rotation.y=-0.2;
     const ang=lerp(-0.62,0.62,easeIO(u));    // one slow motivated orbit (labelled test move)
-    const R=7.2;
+    const R=9.7;
     emma.headG.rotation.y=ang*0.55;
     wave(emma,t); emma.armR.sh.rotation.z*=0.92;
     setCam(Math.sin(ang)*R,2.5,Math.cos(ang)*R, 0,1.6,0.25);
   }
   else if(shot.id==='sit'){
-    emma.root.position.set(-0.62,0,-0.12); emma.root.rotation.y=0.22;
-    michael.root.position.set(0.62,0,-0.12); michael.root.rotation.y=-0.22;
+    emma.root.position.set(-0.62,0,-0.42); emma.root.rotation.y=0.22;
+    michael.root.position.set(0.62,0,-0.42); michael.root.rotation.y=-0.22;
     sitPose(emma,t,true); sitPose(michael,t,false);
     michael.headG.rotation.y=-0.3+Math.sin(t*1.1)*0.06;
     michael.headG.rotation.x=0.1+Math.max(0,Math.sin(t*2.2))*0.07; // nod
-    setCam(0,2.2,7.3, 0,1.4,0.3);
+    setCam(0,2.35,8.6, 0,1.35,0.2);
   }
   else { // closer
     emma.root.position.set(-0.7,0,1.55); emma.root.rotation.y=0.12;
@@ -401,7 +458,7 @@ function poseAt(t){
     wave(emma,t); emma.armR.sh.rotation.z*=w;
     wave(michael,t,michael.armL); michael.armL.sh.rotation.z*=w;
     emma.body.position.y+=Math.abs(Math.sin(t*3.2))*0.03*w;
-    setCam(0,2.4,7.5, 0,1.58,0.6);
+    setCam(0,2.6,10.1, 0,1.55,0.6);
   }
 }
 
