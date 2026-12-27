@@ -244,7 +244,7 @@ const rt=new THREE.WebGLRenderTarget(W*SS,H*SS,{samples:4,type:THREE.HalfFloatTy
 rt.depthTexture=new THREE.DepthTexture(W*SS,H*SS);
 const fsCam=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
 const postU={src:{value:rt.texture},dep:{value:rt.depthTexture},res:{value:new THREE.Vector2(W,H)},
-  focus:{value:6},cinf:{value:5},nearK:{value:camera.near},farK:{value:camera.far}};
+  focus:{value:6},cinf:{value:4.5},nearK:{value:camera.near},farK:{value:camera.far}};
 const postScene=new THREE.Scene();
 postScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({uniforms:postU,depthTest:false,depthWrite:false,
   vertexShader:`varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}`,
@@ -267,7 +267,7 @@ postScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMateri
       float w=smoothstep(r*rr-1.5,r*rr+.5,cs+.5);
       acc+=tap(vUv+o).rgb*w;ws+=w;}
     vec3 blurred=acc/max(ws,1e-3);
-    vec3 col=mix(sharp,blurred,smoothstep(0.5,2.2,c0)); // smooth DOF blend, no threshold crawl
+    vec3 col=mix(sharp,blurred,smoothstep(1.2,2.4,c0)); // DOF only far from focus, smooth blend
     float l=dot(col,vec3(.299,.587,.114));col=mix(vec3(l),col,1.07);      // saturation
     col=(col-0.5)*1.06+0.5;                                                 // gentle contrast
     vec2 q=vUv-.5;col*=1.-0.30*dot(q*vec2(1.,.75),q*vec2(1.,.75))*2.2;      // vignette
