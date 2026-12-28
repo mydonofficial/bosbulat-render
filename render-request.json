@@ -1,7 +1,7 @@
 {
- "project": "boskartun-25d-upgrade",
- "total_frames": 897,
- "chunks": 20,
+ "project": "fired-friday",
+ "total_frames": 2120,
+ "chunks": 15,
  "fps": 30,
- "request_id": "boskartun-25d-upgrade-v3-antiflicker-c"
+ "request_id": "fired-friday-v1"
 }

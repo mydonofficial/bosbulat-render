@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Noto Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:02.20,W,,0,0,0,,{\pos(540,1400)}She was fired on Friday.
+Dialogue: 0,0:00:02.20,0:00:03.45,W,,0,0,0,,{\pos(540,1400)}By Monday, she
+Dialogue: 0,0:00:03.45,0:00:05.12,W,,0,0,0,,{\pos(540,1400)}had a better job.
+Dialogue: 0,0:00:05.65,0:00:08.35,W,,0,0,0,,{\pos(540,1400)}For six years, Sarah fixed
+Dialogue: 0,0:00:08.35,0:00:11.58,W,,0,0,0,,{\pos(540,1400)}every problem nobody\Nelse could. Quietly.
+Dialogue: 0,0:00:12.12,0:00:13.86,W,,0,0,0,,{\pos(540,1400)}Her boss took the
+Dialogue: 0,0:00:13.86,0:00:15.61,W,,0,0,0,,{\pos(540,1400)}credit. Every single time.
+Dialogue: 0,0:00:16.15,0:00:18.33,W,,0,0,0,,{\pos(540,1400)}Then a\Nnew manager arrived,
+Dialogue: 0,0:00:18.33,0:00:20.95,W,,0,0,0,,{\pos(540,1400)}and her salary\Nlooked too expensive.
+Dialogue: 0,0:00:21.49,0:00:23.53,W,,0,0,0,,{\pos(540,1400)}Friday, 5 p.m. "We have
+Dialogue: 0,0:00:23.53,0:00:25.16,W,,0,0,0,,{\pos(540,1400)}to let you go."
+Dialogue: 0,0:00:25.72,0:00:27.80,W,,0,0,0,,{\pos(540,1400)}That night, she did one
+Dialogue: 0,0:00:27.80,0:00:29.88,W,,0,0,0,,{\pos(540,1400)}thing. She\Nupdated her profile.
+Dialogue: 0,0:00:29.88,0:00:31.13,W,,0,0,0,,{\pos(540,1400)}Six years of
+Dialogue: 0,0:00:31.13,0:00:32.79,W,,0,0,0,,{\pos(540,1400)}results, in one page.
+Dialogue: 0,0:00:33.35,0:00:36.14,W,,0,0,0,,{\pos(540,1400)}Saturday, three\Ncompanies called. Sunday,
+Dialogue: 0,0:00:36.14,0:00:38.92,W,,0,0,0,,{\pos(540,1400)}she interviewed\Nfrom her kitchen.
+Dialogue: 0,0:00:39.49,0:00:41.64,W,,0,0,0,,{\pos(540,1400)}Monday morning,\Nshe walked into
+Dialogue: 0,0:00:41.64,0:00:43.79,W,,0,0,0,,{\pos(540,1400)}a new\Noffice. Better title.
+Dialogue: 0,0:00:43.79,0:00:45.51,W,,0,0,0,,{\pos(540,1400)}Better pay. A boss
+Dialogue: 0,0:00:45.51,0:00:47.23,W,,0,0,0,,{\pos(540,1400)}who said her name.
+Dialogue: 0,0:00:47.79,0:00:49.80,W,,0,0,0,,{\pos(540,1400)}Her old boss called that
+Dialogue: 0,0:00:49.80,0:00:51.81,W,,0,0,0,,{\pos(540,1400)}afternoon. "We\Nneed you back."
+Dialogue: 0,0:00:51.81,0:00:53.42,W,,0,0,0,,{\pos(540,1400)}She smiled. "I'm busy."
+Dialogue: 0,0:00:53.99,0:00:56.07,W,,0,0,0,,{\pos(540,1400)}Sarah wasn't\Nlucky. She was
+Dialogue: 0,0:00:56.07,0:00:58.16,W,,0,0,0,,{\pos(540,1400)}ready. Keep\Nyour results written
+Dialogue: 0,0:00:58.16,0:01:00.24,W,,0,0,0,,{\pos(540,1400)}down, keep\Nyour profile updated,
+Dialogue: 0,0:01:00.24,0:01:02.33,W,,0,0,0,,{\pos(540,1400)}because the best time to
+Dialogue: 0,0:01:02.33,0:01:04.41,W,,0,0,0,,{\pos(540,1400)}find a better job is
+Dialogue: 0,0:01:04.41,0:01:06.50,W,,0,0,0,,{\pos(540,1400)}before you need one. Have
+Dialogue: 0,0:01:06.50,0:01:08.58,W,,0,0,0,,{\pos(540,1400)}you ever been fired, and
+Dialogue: 0,0:01:08.58,0:01:10.25,W,,0,0,0,,{\pos(540,1400)}it turned out better?
