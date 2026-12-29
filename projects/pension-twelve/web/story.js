@@ -1,11 +1,16 @@
 // "He Worked 30 Years. His Pension Was $12." BosKartun ordinary vertical.
-export const FPS = 30, TOTAL = 2205;
+export const FPS = 30, TOTAL = 2188;
 export const SHOTS = [
-  { id: 'hook', a: 0, b: 229, light: 'day' }, { id: 'young', a: 230, b: 376, light: 'day' },
-  { id: 'stayed', a: 377, b: 549, light: 'day' }, { id: 'picnic', a: 550, b: 701, light: 'day' },
-  { id: 'believed', a: 702, b: 862, light: 'day' }, { id: 'retire', a: 863, b: 1024, light: 'day' },
-  { id: 'check', a: 1025, b: 1170, light: 'day' }, { id: 'shrunk', a: 1171, b: 1422, light: 'day' },
-  { id: 'back', a: 1423, b: 1642, light: 'day' }, { id: 'closer', a: 1643, b: 2204, light: 'golden' },
+  { id: 'hook', a: 0, b: 240, light: 'day' },
+  { id: 'young', a: 241, b: 383, light: 'day' },
+  { id: 'stayed', a: 384, b: 552, light: 'day' },
+  { id: 'picnic', a: 553, b: 698, light: 'day' },
+  { id: 'believed', a: 699, b: 853, light: 'day' },
+  { id: 'retire', a: 854, b: 1009, light: 'day' },
+  { id: 'check', a: 1010, b: 1147, light: 'day' },
+  { id: 'shrunk', a: 1148, b: 1409, light: 'day' },
+  { id: 'back', a: 1410, b: 1641, light: 'day' },
+  { id: 'closer', a: 1642, b: 2187, light: 'golden' },
 ];
 export const shotAt = (f) => SHOTS.find((s) => f >= s.a && f <= s.b) || SHOTS[SHOTS.length - 1];
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
