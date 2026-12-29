@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Noto Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,9,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:02.32,W,,0,0,0,,{\pos(540,1400)}He worked for the same
+Dialogue: 0,0:00:02.32,0:00:04.52,W,,0,0,0,,{\pos(540,1400)}company for\Nthirty years. His
+Dialogue: 0,0:00:04.52,0:00:07.16,W,,0,0,0,,{\pos(540,1400)}first pension check\Nwas twelve dollars.
+Dialogue: 0,0:00:07.78,0:00:09.93,W,,0,0,0,,{\pos(540,1400)}Frank started\Nat twenty-two,
+Dialogue: 0,0:00:09.93,0:00:12.08,W,,0,0,0,,{\pos(540,1400)}sweeping the\Nfactory floor.
+Dialogue: 0,0:00:12.70,0:00:15.27,W,,0,0,0,,{\pos(540,1400)}He stayed\Nthrough recessions, new
+Dialogue: 0,0:00:15.27,0:00:17.85,W,,0,0,0,,{\pos(540,1400)}bosses, and\Nthree company sales.
+Dialogue: 0,0:00:18.47,0:00:20.58,W,,0,0,0,,{\pos(540,1400)}Every year,\Nthe company promised:
+Dialogue: 0,0:00:20.58,0:00:23.12,W,,0,0,0,,{\pos(540,1400)}We take care of our own.
+Dialogue: 0,0:00:23.52,0:00:25.63,W,,0,0,0,,{\pos(540,1400)}Frank believed them. So he
+Dialogue: 0,0:00:25.63,0:00:28.59,W,,0,0,0,,{\pos(540,1400)}never saved a\Ndollar of his own.
+Dialogue: 0,0:00:28.89,0:00:31.01,W,,0,0,0,,{\pos(540,1400)}At sixty-five,\Nthey gave him
+Dialogue: 0,0:00:31.01,0:00:33.96,W,,0,0,0,,{\pos(540,1400)}a cake, a\Nwatch, and a handshake.
+Dialogue: 0,0:00:34.29,0:00:36.40,W,,0,0,0,,{\pos(540,1400)}Then the first pension
+Dialogue: 0,0:00:36.40,0:00:38.52,W,,0,0,0,,{\pos(540,1400)}check arrived.\NTwelve dollars.
+Dialogue: 0,0:00:39.14,0:00:41.43,W,,0,0,0,,{\pos(540,1400)}The pension\Nplan had changed
+Dialogue: 0,0:00:41.43,0:00:43.72,W,,0,0,0,,{\pos(540,1400)}hands so many times, his
+Dialogue: 0,0:00:43.72,0:00:46.93,W,,0,0,0,,{\pos(540,1400)}thirty years had\Nshrunk to almost nothing.
+Dialogue: 0,0:00:47.55,0:00:49.79,W,,0,0,0,,{\pos(540,1400)}Frank went back to work
+Dialogue: 0,0:00:49.79,0:00:52.03,W,,0,0,0,,{\pos(540,1400)}at sixty-six.\NPart-time, at the
+Dialogue: 0,0:00:52.03,0:00:54.27,W,,0,0,0,,{\pos(540,1400)}hardware store\Ndown the street.
+Dialogue: 0,0:00:54.89,0:00:57.10,W,,0,0,0,,{\pos(540,1400)}Loyalty is\Nnot a retirement
+Dialogue: 0,0:00:57.10,0:00:59.31,W,,0,0,0,,{\pos(540,1400)}plan. Check\Nyour pension statement
+Dialogue: 0,0:00:59.31,0:01:01.52,W,,0,0,0,,{\pos(540,1400)}every year, and save your
+Dialogue: 0,0:01:01.52,0:01:03.73,W,,0,0,0,,{\pos(540,1400)}own money on the side,
+Dialogue: 0,0:01:03.73,0:01:05.94,W,,0,0,0,,{\pos(540,1400)}because the\Ncompany can change
+Dialogue: 0,0:01:05.94,0:01:08.15,W,,0,0,0,,{\pos(540,1400)}hands, but\Nyour savings answer
+Dialogue: 0,0:01:08.15,0:01:10.36,W,,0,0,0,,{\pos(540,1400)}to you. Do you know
+Dialogue: 0,0:01:10.36,0:01:13.01,W,,0,0,0,,{\pos(540,1400)}what your pension\Nwill actually pay?
